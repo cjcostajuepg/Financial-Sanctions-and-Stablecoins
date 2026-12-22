@@ -1,0 +1,19 @@
+series,date,event,type,abnormal,p_value,n_placebo
+Premium (pp),2022-02-24,Invasion; first sanction packages,Sanction,4.669615339891099,0.008169934640522876,1223
+Premium (pp),2022-03-02,EU SWIFT exclusion of seven banks,Sanction,5.438342355897635,0.0024509803921568627,1223
+Premium (pp),2022-04-05,US designates Garantex,Enforcement,6.982705888656948,0.0008169934640522876,1223
+Premium (pp),2022-04-08,"EU caps crypto services to Russians at EUR 10,000",Enforcement,7.295128340432313,0.0008169934640522876,1223
+Premium (pp),2022-10-06,EU bans all crypto wallet services to Russians,Enforcement,0.37460454795627185,0.6617647058823529,1223
+Log ruble crypto volume,2022-02-24,Invasion; first sanction packages,Sanction,1.1335195140424954,0.008169934640522876,1223
+Log ruble crypto volume,2022-03-02,EU SWIFT exclusion of seven banks,Sanction,1.040327598076484,0.012254901960784314,1223
+Log ruble crypto volume,2022-04-05,US designates Garantex,Enforcement,-0.16681240141981668,0.5980392156862745,1223
+Log ruble crypto volume,2022-04-08,"EU caps crypto services to Russians at EUR 10,000",Enforcement,-0.51430562767972,0.1568627450980392,1223
+Log ruble crypto volume,2022-10-06,EU bans all crypto wallet services to Russians,Enforcement,0.6156322329972461,0.11274509803921569,1223
+Log A7A5 transfers,2025-08-14,"US designates Grinex, re-designates Garantex",Enforcement,0.26954094436149223,0.5110294117647058,271
+Log A7A5 transfers,2025-10-23,EU transaction ban on A7A5,Enforcement,0.44083872321023776,0.34558823529411764,271
+Log A7A5 transfers,2026-04-04,Grinex takes card top-ups offline,Enforcement,0.007904390293147046,0.9742647058823529,271
+Log A7A5 transfers,2026-07-01,Russian regime for crypto payments in trade,Legalization,0.5862750145115356,0.27941176470588236,271
+Log A7A5 settlement value,2025-08-14,"US designates Grinex, re-designates Garantex",Enforcement,-0.4588430121193916,0.7242647058823529,271
+Log A7A5 settlement value,2025-10-23,EU transaction ban on A7A5,Enforcement,-0.5599038520491781,0.6838235294117647,271
+Log A7A5 settlement value,2026-04-04,Grinex takes card top-ups offline,Enforcement,-1.1327106253942993,0.41544117647058826,271
+Log A7A5 settlement value,2026-07-01,Russian regime for crypto payments in trade,Legalization,0.17453276852128496,0.8860294117647058,271
