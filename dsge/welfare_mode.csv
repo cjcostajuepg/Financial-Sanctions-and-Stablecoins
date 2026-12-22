@@ -1,0 +1,10 @@
+scenario,ce_loss
+Baseline,5.198016
+No crypto,5.452028
+Import rail only,5.233724
+Enforcement in 2022Q2,5.230924
+No legalization,5.232477
+Own stablecoin,5.018284
+Volatile asset (BTC-like),5.439461
+No financial demand,5.187950
+No capital controls,5.193629

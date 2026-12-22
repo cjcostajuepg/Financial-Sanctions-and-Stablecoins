@@ -1,0 +1,1569 @@
+var,quarter,group,contribution
+gdp,2014Q2,Sanctions,0.19847997338872855
+gdp,2014Q3,Sanctions,-1.1654367270835164
+gdp,2014Q4,Sanctions,-1.1972834348179875
+gdp,2015Q1,Sanctions,-1.2756656551805154
+gdp,2015Q2,Sanctions,-1.212262826989867
+gdp,2015Q3,Sanctions,-1.2453076815580755
+gdp,2015Q4,Sanctions,-1.2161617079100302
+gdp,2016Q1,Sanctions,-1.1686397415589482
+gdp,2016Q2,Sanctions,-1.074602358137254
+gdp,2016Q3,Sanctions,-1.5230018396297043
+gdp,2016Q4,Sanctions,-1.6092190057039755
+gdp,2017Q1,Sanctions,-1.5427929731085641
+gdp,2017Q2,Sanctions,-1.4900944162150793
+gdp,2017Q3,Sanctions,-1.4653575263821745
+gdp,2017Q4,Sanctions,-1.5514532328611592
+gdp,2018Q1,Sanctions,-1.5594342247786406
+gdp,2018Q2,Sanctions,-1.486926880159715
+gdp,2018Q3,Sanctions,-1.4734541491667392
+gdp,2018Q4,Sanctions,-1.414920305433295
+gdp,2019Q1,Sanctions,-1.608561164282692
+gdp,2019Q2,Sanctions,-1.5412046391490577
+gdp,2019Q3,Sanctions,-1.4720384691456165
+gdp,2019Q4,Sanctions,-1.4020982109233393
+gdp,2020Q1,Sanctions,-1.364796495126814
+gdp,2020Q2,Sanctions,-1.296837976749671
+gdp,2020Q3,Sanctions,-1.2903324945625914
+gdp,2020Q4,Sanctions,-1.306273307677525
+gdp,2021Q1,Sanctions,-1.2951095968610713
+gdp,2021Q2,Sanctions,-1.2624784697529265
+gdp,2021Q3,Sanctions,-1.2647039149627952
+gdp,2021Q4,Sanctions,-1.2873246304660593
+gdp,2022Q1,Sanctions,-3.4533089571868003
+gdp,2022Q2,Sanctions,-3.8144420714326084
+gdp,2022Q3,Sanctions,-3.9273965504941906
+gdp,2022Q4,Sanctions,-4.1470268667714265
+gdp,2023Q1,Sanctions,-4.285410974676711
+gdp,2023Q2,Sanctions,-4.369140771039639
+gdp,2023Q3,Sanctions,-4.426863037652834
+gdp,2023Q4,Sanctions,-4.488569640591007
+gdp,2024Q1,Sanctions,-4.591351388902856
+gdp,2024Q2,Sanctions,-4.657173463438427
+gdp,2024Q3,Sanctions,-4.651789917929635
+gdp,2024Q4,Sanctions,-4.721860028810414
+gdp,2025Q1,Sanctions,-4.794514319461164
+gdp,2025Q2,Sanctions,-4.954489913614253
+gdp,2025Q3,Sanctions,-5.004417502998568
+gdp,2025Q4,Sanctions,-5.039378705254709
+gdp,2026Q1,Sanctions,-5.073231583665886
+gdp,2026Q2,Sanctions,-5.173402481881583
+gdp,2014Q2,"Enforcement, legal, volatility",-0.4281028923405319
+gdp,2014Q3,"Enforcement, legal, volatility",0.46257521565661697
+gdp,2014Q4,"Enforcement, legal, volatility",0.6948245123853393
+gdp,2015Q1,"Enforcement, legal, volatility",-1.087866532239605
+gdp,2015Q2,"Enforcement, legal, volatility",0.039122363219000214
+gdp,2015Q3,"Enforcement, legal, volatility",0.956826764233239
+gdp,2015Q4,"Enforcement, legal, volatility",0.9798590227353295
+gdp,2016Q1,"Enforcement, legal, volatility",1.1085144740180068
+gdp,2016Q2,"Enforcement, legal, volatility",1.1576345683787626
+gdp,2016Q3,"Enforcement, legal, volatility",1.7164583048468465
+gdp,2016Q4,"Enforcement, legal, volatility",1.7308895677635803
+gdp,2017Q1,"Enforcement, legal, volatility",1.511071571444041
+gdp,2017Q2,"Enforcement, legal, volatility",1.7938430932107632
+gdp,2017Q3,"Enforcement, legal, volatility",2.305230183243479
+gdp,2017Q4,"Enforcement, legal, volatility",2.4923804721046654
+gdp,2018Q1,"Enforcement, legal, volatility",1.9467028646655047
+gdp,2018Q2,"Enforcement, legal, volatility",2.068023094927117
+gdp,2018Q3,"Enforcement, legal, volatility",2.1849099608500095
+gdp,2018Q4,"Enforcement, legal, volatility",2.016598574780193
+gdp,2019Q1,"Enforcement, legal, volatility",1.7724062639446039
+gdp,2019Q2,"Enforcement, legal, volatility",2.108829097578728
+gdp,2019Q3,"Enforcement, legal, volatility",2.313336426776954
+gdp,2019Q4,"Enforcement, legal, volatility",2.0888993935855074
+gdp,2020Q1,"Enforcement, legal, volatility",2.0350935029258843
+gdp,2020Q2,"Enforcement, legal, volatility",2.9733180301754394
+gdp,2020Q3,"Enforcement, legal, volatility",3.1937742869918817
+gdp,2020Q4,"Enforcement, legal, volatility",2.954717362701483
+gdp,2021Q1,"Enforcement, legal, volatility",2.4564477195759937
+gdp,2021Q2,"Enforcement, legal, volatility",2.3890232989489832
+gdp,2021Q3,"Enforcement, legal, volatility",2.9599518199839814
+gdp,2021Q4,"Enforcement, legal, volatility",2.004098232362713
+gdp,2022Q1,"Enforcement, legal, volatility",2.5448565076231295
+gdp,2022Q2,"Enforcement, legal, volatility",-0.04957866558451207
+gdp,2022Q3,"Enforcement, legal, volatility",3.5245750996115364
+gdp,2022Q4,"Enforcement, legal, volatility",3.3500621956421734
+gdp,2023Q1,"Enforcement, legal, volatility",3.600208786929996
+gdp,2023Q2,"Enforcement, legal, volatility",3.838436493955495
+gdp,2023Q3,"Enforcement, legal, volatility",4.134278891827502
+gdp,2023Q4,"Enforcement, legal, volatility",3.2428414307541757
+gdp,2024Q1,"Enforcement, legal, volatility",2.860013903248086
+gdp,2024Q2,"Enforcement, legal, volatility",2.783100152126678
+gdp,2024Q3,"Enforcement, legal, volatility",2.7924664463332163
+gdp,2024Q4,"Enforcement, legal, volatility",2.865316128067756
+gdp,2025Q1,"Enforcement, legal, volatility",1.8101947908887412
+gdp,2025Q2,"Enforcement, legal, volatility",2.074313544134751
+gdp,2025Q3,"Enforcement, legal, volatility",2.138635182175239
+gdp,2025Q4,"Enforcement, legal, volatility",2.2264069363195382
+gdp,2026Q1,"Enforcement, legal, volatility",1.2571480074060468
+gdp,2026Q2,"Enforcement, legal, volatility",1.7266139749737766
+gdp,2014Q2,"Capital controls, financial demand",-0.0005003321421963169
+gdp,2014Q3,"Capital controls, financial demand",9.181767493221517e-05
+gdp,2014Q4,"Capital controls, financial demand",0.0011790362808701586
+gdp,2015Q1,"Capital controls, financial demand",-5.690515098498126e-05
+gdp,2015Q2,"Capital controls, financial demand",-0.0015394851445455064
+gdp,2015Q3,"Capital controls, financial demand",0.00018798367716410047
+gdp,2015Q4,"Capital controls, financial demand",0.00011440438351218518
+gdp,2016Q1,"Capital controls, financial demand",0.0007252235079611444
+gdp,2016Q2,"Capital controls, financial demand",-0.001112955166918715
+gdp,2016Q3,"Capital controls, financial demand",0.0005912127757587132
+gdp,2016Q4,"Capital controls, financial demand",-0.00031595150004629373
+gdp,2017Q1,"Capital controls, financial demand",-0.0006176497057464697
+gdp,2017Q2,"Capital controls, financial demand",0.0002460261008378392
+gdp,2017Q3,"Capital controls, financial demand",0.00020150769139817178
+gdp,2017Q4,"Capital controls, financial demand",-0.0011275125650351359
+gdp,2018Q1,"Capital controls, financial demand",-0.00011461851264852222
+gdp,2018Q2,"Capital controls, financial demand",-0.0004888564260375366
+gdp,2018Q3,"Capital controls, financial demand",-0.0012590379097146
+gdp,2018Q4,"Capital controls, financial demand",-0.0009675367026325583
+gdp,2019Q1,"Capital controls, financial demand",-0.0007408826603431061
+gdp,2019Q2,"Capital controls, financial demand",-0.0017017613465291682
+gdp,2019Q3,"Capital controls, financial demand",-0.0017185392672042748
+gdp,2019Q4,"Capital controls, financial demand",0.009512605211530453
+gdp,2020Q1,"Capital controls, financial demand",-0.04405151157727254
+gdp,2020Q2,"Capital controls, financial demand",0.05424155305581971
+gdp,2020Q3,"Capital controls, financial demand",-0.019516074880965226
+gdp,2020Q4,"Capital controls, financial demand",0.013897730120872826
+gdp,2021Q1,"Capital controls, financial demand",0.03465152821393502
+gdp,2021Q2,"Capital controls, financial demand",-0.029301222282789564
+gdp,2021Q3,"Capital controls, financial demand",0.0061973705520863296
+gdp,2021Q4,"Capital controls, financial demand",-0.0017528341701937128
+gdp,2022Q1,"Capital controls, financial demand",-0.04494121685570725
+gdp,2022Q2,"Capital controls, financial demand",-0.02416226563096907
+gdp,2022Q3,"Capital controls, financial demand",0.0036055026110236132
+gdp,2022Q4,"Capital controls, financial demand",0.045310366390613435
+gdp,2023Q1,"Capital controls, financial demand",0.007415853070691493
+gdp,2023Q2,"Capital controls, financial demand",-0.010857738211700035
+gdp,2023Q3,"Capital controls, financial demand",-0.004446330104068517
+gdp,2023Q4,"Capital controls, financial demand",0.017119861302103627
+gdp,2024Q1,"Capital controls, financial demand",0.07631758920151602
+gdp,2024Q2,"Capital controls, financial demand",-0.022754347263871114
+gdp,2024Q3,"Capital controls, financial demand",-0.013926290904992656
+gdp,2024Q4,"Capital controls, financial demand",-0.009349120560214478
+gdp,2025Q1,"Capital controls, financial demand",-0.013138147777924523
+gdp,2025Q2,"Capital controls, financial demand",-0.0011965121702551813
+gdp,2025Q3,"Capital controls, financial demand",-0.0003992071276042093
+gdp,2025Q4,"Capital controls, financial demand",-0.005954133181162652
+gdp,2026Q1,"Capital controls, financial demand",0.009565622901493587
+gdp,2026Q2,"Capital controls, financial demand",-0.007519011964916134
+gdp,2014Q2,Oil price,0.750380268125743
+gdp,2014Q3,Oil price,0.47767343553944025
+gdp,2014Q4,Oil price,-2.380863559927504
+gdp,2015Q1,Oil price,-5.768531217542751
+gdp,2015Q2,Oil price,-3.7537077056803834
+gdp,2015Q3,Oil price,-5.780176475954111
+gdp,2015Q4,Oil price,-6.9820577073724435
+gdp,2016Q1,Oil price,-9.228675864778044
+gdp,2016Q2,Oil price,-5.532369374197029
+gdp,2016Q3,Oil price,-5.199533545235445
+gdp,2016Q4,Oil price,-3.9295992034357092
+gdp,2017Q1,Oil price,-2.8516247619949984
+gdp,2017Q2,Oil price,-3.3900915047167532
+gdp,2017Q3,Oil price,-2.8533475339424594
+gdp,2017Q4,Oil price,-0.737565012128433
+gdp,2018Q1,Oil price,0.4856068972281613
+gdp,2018Q2,Oil price,1.9737808470312581
+gdp,2018Q3,Oil price,2.3720037673944834
+gdp,2018Q4,Oil price,1.3086146985145994
+gdp,2019Q1,Oil price,0.7043770404499343
+gdp,2019Q2,Oil price,1.6685554282033572
+gdp,2019Q3,Oil price,0.727998704571617
+gdp,2019Q4,Oil price,0.9419049280743805
+gdp,2020Q1,Oil price,-1.25306007879126
+gdp,2020Q2,Oil price,-5.96326430711106
+gdp,2020Q3,Oil price,-2.8057016672974173
+gdp,2020Q4,Oil price,-2.1959104502352225
+gdp,2021Q1,Oil price,1.3800822146116325
+gdp,2021Q2,Oil price,2.793710037536442
+gdp,2021Q3,Oil price,3.459519248672964
+gdp,2021Q4,Oil price,4.384280678677243
+gdp,2022Q1,Oil price,6.640244267155402
+gdp,2022Q2,Oil price,8.163941698965862
+gdp,2022Q3,Oil price,6.578968883458047
+gdp,2022Q4,Oil price,5.4613618768372
+gdp,2023Q1,Oil price,4.627569714620327
+gdp,2023Q2,Oil price,4.070508826691123
+gdp,2023Q3,Oil price,5.249269128547067
+gdp,2023Q4,Oil price,4.877634584335458
+gdp,2024Q1,Oil price,4.778568685221491
+gdp,2024Q2,Oil price,5.265605539337673
+gdp,2024Q3,Oil price,4.461789985892408
+gdp,2024Q4,Oil price,3.7797208808905225
+gdp,2025Q1,Oil price,3.9706346279535665
+gdp,2025Q2,Oil price,2.7133206731273996
+gdp,2025Q3,Oil price,2.9600242488203365
+gdp,2025Q4,Oil price,2.1129119087591626
+gdp,2026Q1,Oil price,4.599174886902872
+gdp,2026Q2,Oil price,7.150876344809572
+gdp,2014Q2,"Foreign demand, risk premium",-2.051838519620233
+gdp,2014Q3,"Foreign demand, risk premium",-1.9735581405975475
+gdp,2014Q4,"Foreign demand, risk premium",-0.66374369050142
+gdp,2015Q1,"Foreign demand, risk premium",-1.5186790432700155
+gdp,2015Q2,"Foreign demand, risk premium",-5.248044388607216
+gdp,2015Q3,"Foreign demand, risk premium",-3.314230888376521
+gdp,2015Q4,"Foreign demand, risk premium",-2.8008665908673938
+gdp,2016Q1,"Foreign demand, risk premium",-1.8522272087686011
+gdp,2016Q2,"Foreign demand, risk premium",-4.0368539737317075
+gdp,2016Q3,"Foreign demand, risk premium",-2.9620415926458104
+gdp,2016Q4,"Foreign demand, risk premium",-3.018651720788458
+gdp,2017Q1,"Foreign demand, risk premium",-2.75403191314341
+gdp,2017Q2,"Foreign demand, risk premium",-1.3415280905396756
+gdp,2017Q3,"Foreign demand, risk premium",-0.8001404657926351
+gdp,2017Q4,"Foreign demand, risk premium",-2.061880038150041
+gdp,2018Q1,"Foreign demand, risk premium",-1.4382477914243363
+gdp,2018Q2,"Foreign demand, risk premium",-1.585223180657793
+gdp,2018Q3,"Foreign demand, risk premium",-2.2187899694401905
+gdp,2018Q4,"Foreign demand, risk premium",-1.6532732556541996
+gdp,2019Q1,"Foreign demand, risk premium",-1.0890360250942115
+gdp,2019Q2,"Foreign demand, risk premium",-1.1379609160005375
+gdp,2019Q3,"Foreign demand, risk premium",-0.2128004473012339
+gdp,2019Q4,"Foreign demand, risk premium",0.48128558786774517
+gdp,2020Q1,"Foreign demand, risk premium",-0.06798885816376586
+gdp,2020Q2,"Foreign demand, risk premium",-3.227948828007444
+gdp,2020Q3,"Foreign demand, risk premium",-2.0137176852245933
+gdp,2020Q4,"Foreign demand, risk premium",0.6472451250158966
+gdp,2021Q1,"Foreign demand, risk premium",-0.18011589800604028
+gdp,2021Q2,"Foreign demand, risk premium",2.597987425221397
+gdp,2021Q3,"Foreign demand, risk premium",0.13369925732411916
+gdp,2021Q4,"Foreign demand, risk premium",2.0830874370710664
+gdp,2022Q1,"Foreign demand, risk premium",1.900562692074555
+gdp,2022Q2,"Foreign demand, risk premium",-5.885201738758816
+gdp,2022Q3,"Foreign demand, risk premium",-5.962747308135709
+gdp,2022Q4,"Foreign demand, risk premium",-1.8967978859476542
+gdp,2023Q1,"Foreign demand, risk premium",0.27733403896729525
+gdp,2023Q2,"Foreign demand, risk premium",2.3566489855669426
+gdp,2023Q3,"Foreign demand, risk premium",1.3926207655079519
+gdp,2023Q4,"Foreign demand, risk premium",1.6154578838639178
+gdp,2024Q1,"Foreign demand, risk premium",3.4467537238693122
+gdp,2024Q2,"Foreign demand, risk premium",3.7276815257719784
+gdp,2024Q3,"Foreign demand, risk premium",4.374986625604119
+gdp,2024Q4,"Foreign demand, risk premium",6.070662710645817
+gdp,2025Q1,"Foreign demand, risk premium",4.796194748821123
+gdp,2025Q2,"Foreign demand, risk premium",5.107284145737064
+gdp,2025Q3,"Foreign demand, risk premium",4.540280874496222
+gdp,2025Q4,"Foreign demand, risk premium",5.456168586960944
+gdp,2026Q1,"Foreign demand, risk premium",4.026645389532575
+gdp,2026Q2,"Foreign demand, risk premium",3.593575743940277
+gdp,2014Q2,"Domestic (TFP, monetary)",-0.1906038772719639
+gdp,2014Q3,"Domestic (TFP, monetary)",-0.07342257800284202
+gdp,2014Q4,"Domestic (TFP, monetary)",0.6523869781449937
+gdp,2015Q1,"Domestic (TFP, monetary)",6.118630398454745
+gdp,2015Q2,"Domestic (TFP, monetary)",5.159219179937806
+gdp,2015Q3,"Domestic (TFP, monetary)",5.383699358179238
+gdp,2015Q4,"Domestic (TFP, monetary)",5.928322794306412
+gdp,2016Q1,"Domestic (TFP, monetary)",7.43586806560464
+gdp,2016Q2,"Domestic (TFP, monetary)",5.0776330154722435
+gdp,2016Q3,"Domestic (TFP, monetary)",4.076768206353731
+gdp,2016Q4,"Domestic (TFP, monetary)",3.5482638341091044
+gdp,2017Q1,"Domestic (TFP, monetary)",3.032528488334021
+gdp,2017Q2,"Domestic (TFP, monetary)",2.395654541749552
+gdp,2017Q3,"Domestic (TFP, monetary)",1.213662537949407
+gdp,2017Q4,"Domestic (TFP, monetary)",-0.42608472814783405
+gdp,2018Q1,"Domestic (TFP, monetary)",0.22813271184206615
+gdp,2018Q2,"Domestic (TFP, monetary)",-0.7439574290604812
+gdp,2018Q3,"Domestic (TFP, monetary)",-0.7258279391789128
+gdp,2018Q4,"Domestic (TFP, monetary)",0.3430512741399577
+gdp,2019Q1,"Domestic (TFP, monetary)",0.7560237948246947
+gdp,2019Q2,"Domestic (TFP, monetary)",-0.05481744142376734
+gdp,2019Q3,"Domestic (TFP, monetary)",0.4617624871851741
+gdp,2019Q4,"Domestic (TFP, monetary)",0.8381523346174344
+gdp,2020Q1,"Domestic (TFP, monetary)",1.7685636184547826
+gdp,2020Q2,"Domestic (TFP, monetary)",1.1679378125155708
+gdp,2020Q3,"Domestic (TFP, monetary)",0.006374315663476892
+gdp,2020Q4,"Domestic (TFP, monetary)",0.27861463076975324
+gdp,2021Q1,"Domestic (TFP, monetary)",-1.377321824267644
+gdp,2021Q2,"Domestic (TFP, monetary)",-2.063318503530673
+gdp,2021Q3,"Domestic (TFP, monetary)",-4.312951723036049
+gdp,2021Q4,"Domestic (TFP, monetary)",-2.557501456550809
+gdp,2022Q1,"Domestic (TFP, monetary)",-4.409634033714136
+gdp,2022Q2,"Domestic (TFP, monetary)",2.0934854464408468
+gdp,2022Q3,"Domestic (TFP, monetary)",-2.882040961842347
+gdp,2022Q4,"Domestic (TFP, monetary)",-2.053442590577554
+gdp,2023Q1,"Domestic (TFP, monetary)",-2.756626679331011
+gdp,2023Q2,"Domestic (TFP, monetary)",-1.7224480239079054
+gdp,2023Q3,"Domestic (TFP, monetary)",-3.3892201624232325
+gdp,2023Q4,"Domestic (TFP, monetary)",-1.3188073912770741
+gdp,2024Q1,"Domestic (TFP, monetary)",-0.07989920385740767
+gdp,2024Q2,"Domestic (TFP, monetary)",0.21120463656778632
+gdp,2024Q3,"Domestic (TFP, monetary)",-0.7092185079554204
+gdp,2024Q4,"Domestic (TFP, monetary)",-0.8471281538036647
+gdp,2025Q1,"Domestic (TFP, monetary)",1.271280056306418
+gdp,2025Q2,"Domestic (TFP, monetary)",1.7004630845528275
+gdp,2025Q3,"Domestic (TFP, monetary)",1.8866687791383714
+gdp,2025Q4,"Domestic (TFP, monetary)",1.4134189228925096
+gdp,2026Q1,"Domestic (TFP, monetary)",1.2844020891134733
+gdp,2026Q2,"Domestic (TFP, monetary)",-1.0985010149375996
+gdp,2014Q2,Initial values,5.218480567049659
+gdp,2014Q2,Total (smoothed),3.496295187189206
+gdp,2014Q3,Initial values,5.121741825224959
+gdp,2014Q3,Total (smoothed),2.849664848412042
+gdp,2014Q4,Initial values,4.861472498120809
+gdp,2014Q4,Total (smoothed),1.9679723396851
+gdp,2015Q1,Initial values,4.514227179783884
+gdp,2015Q1,Total (smoothed),0.9820582248547566
+gdp,2015Q2,Initial values,4.126816599278993
+gdp,2015Q2,Total (smoothed),-0.8903962639862126
+gdp,2015Q3,Initial values,3.7274002418861
+gdp,2015Q3,Total (smoothed),-0.2716006979129654
+gdp,2015Q4,Initial values,3.3324972994447046
+gdp,2015Q4,Total (smoothed),-0.758292485279909
+gdp,2016Q1,Initial values,2.9514095507635916
+gdp,2016Q1,Total (smoothed),-0.7530255012113938
+gdp,2016Q2,Initial values,2.589004624898348
+gdp,2016Q2,Total (smoothed),-1.8206664524835556
+gdp,2016Q3,Initial values,2.247461675431138
+gdp,2016Q3,Total (smoothed),-1.6432975781034855
+gdp,2016Q4,Initial values,1.9273613971476586
+gdp,2016Q4,Total (smoothed),-1.3512710824078458
+gdp,2017Q1,Initial values,1.6283625177609957
+gdp,2017Q1,Total (smoothed),-0.9771047204136611
+gdp,2017Q2,Initial values,1.3496181317262037
+gdp,2017Q2,Total (smoothed),-0.6823522186841516
+gdp,2017Q3,Initial values,1.0900289059990709
+gdp,2017Q3,Total (smoothed),-0.5097223912339147
+gdp,2017Q4,Initial values,0.8483944521370517
+gdp,2017Q4,Total (smoothed),-1.4373355996107853
+gdp,2018Q1,Initial values,0.6235015082497081
+gdp,2018Q1,Total (smoothed),0.2861473472698149
+gdp,2018Q2,Initial values,0.41417323065909867
+gdp,2018Q2,Total (smoothed),0.6393808263134466
+gdp,2018Q3,Initial values,0.21929482319131863
+gdp,2018Q3,Total (smoothed),0.3568774557402547
+gdp,2018Q4,Initial values,0.03782500344682293
+gdp,2018Q4,Total (smoothed),0.6369284530914453
+gdp,2019Q1,Initial values,-0.13120080443806004
+gdp,2019Q1,Total (smoothed),0.40326822274392643
+gdp,2019Q2,Initial values,-0.2886719295346479
+gdp,2019Q2,Total (smoothed),0.7530278383275455
+gdp,2019Q3,Initial values,-0.43540636582228015
+gdp,2019Q3,Total (smoothed),1.3811337969974096
+gdp,2019Q4,Initial values,-0.5721558204813283
+gdp,2019Q4,Total (smoothed),2.385500817951931
+gdp,2020Q1,Initial values,-0.6996111314926491
+gdp,2020Q1,Total (smoothed),0.3741490462289056
+gdp,2020Q2,Initial values,-0.8184076236491465
+gdp,2020Q2,Total (smoothed),-7.110961339770491
+gdp,2020Q3,Initial values,-0.9291301760554627
+gdp,2020Q3,Total (smoothed),-3.858249495365671
+gdp,2020Q4,Initial values,-1.032317895744472
+gdp,2020Q4,Total (smoothed),-0.6400268050492142
+gdp,2021Q1,Initial values,-1.1284683626488734
+gdp,2021Q1,Total (smoothed),-0.10983421938206755
+gdp,2021Q2,Initial values,-1.2180414505760606
+gdp,2021Q2,Total (smoothed),3.207581115564372
+gdp,2021Q3,Initial values,-1.301462749386184
+gdp,2021Q3,Total (smoothed),-0.3197506908518776
+gdp,2021Q4,Initial values,-1.3791266229331394
+gdp,2021Q4,Total (smoothed),3.245760803990822
+gdp,2022Q1,Initial values,-1.4513989402273977
+gdp,2022Q1,Total (smoothed),1.7263803188690447
+gdp,2022Q2,Initial values,-1.5186195166087264
+gdp,2022Q2,Total (smoothed),-1.034577112608924
+gdp,2022Q3,Initial values,-1.5811042992133408
+gdp,2022Q3,Total (smoothed),-4.246139634004981
+gdp,2022Q4,Initial values,-1.6391473277147446
+gdp,2022Q4,Total (smoothed),-0.879680232141392
+gdp,2023Q1,Initial values,-1.693022497795058
+gdp,2023Q1,Total (smoothed),-0.22253175821446894
+gdp,2023Q2,Initial values,-1.7429851513887114
+gdp,2023Q2,Total (smoothed),2.420162621665604
+gdp,2023Q3,Initial values,-1.789273514590247
+gdp,2023Q3,Total (smoothed),1.1663657411121384
+gdp,2023Q4,Initial values,-1.8321100013021978
+gdp,2023Q4,Total (smoothed),2.1135667270853773
+gdp,2024Q1,Initial values,-1.8717023982296077
+gdp,2024Q1,Total (smoothed),4.618700910550534
+gdp,2024Q2,Initial values,-1.9082449446893415
+gdp,2024Q2,Total (smoothed),5.399419098412476
+gdp,2024Q3,Initial values,-1.941919318867003
+gdp,2024Q3,Total (smoothed),4.312389022172694
+gdp,2024Q4,Initial values,-1.9728955405856943
+gdp,2024Q4,Total (smoothed),5.1644668758441075
+gdp,2025Q1,Initial values,-2.001332799315966
+gdp,2025Q1,Total (smoothed),5.039318957414793
+gdp,2025Q2,Initial values,-2.027380215020547
+gdp,2025Q2,Total (smoothed),4.612314806746987
+gdp,2025Q3,Initial values,-2.051177538461921
+gdp,2025Q3,Total (smoothed),4.4696148360420755
+gdp,2025Q4,Initial values,-2.0728557967790615
+gdp,2025Q4,Total (smoothed),4.090717719717221
+gdp,2026Q1,Initial values,-2.0925378894392304
+gdp,2026Q1,Total (smoothed),4.011166522751345
+gdp,2026Q2,Initial values,-2.1103391390719346
+gdp,2026Q2,Total (smoothed),4.081304415867593
+M,2014Q2,Sanctions,0.5133819743373835
+M,2014Q3,Sanctions,-3.0083954097970014
+M,2014Q4,Sanctions,-3.1265755398753585
+M,2015Q1,Sanctions,-3.365689094528822
+M,2015Q2,Sanctions,-3.240040676212241
+M,2015Q3,Sanctions,-3.361455583559575
+M,2015Q4,Sanctions,-3.3225814782084524
+M,2016Q1,Sanctions,-3.2348291962678135
+M,2016Q2,Sanctions,-3.0248616082213315
+M,2016Q3,Sanctions,-4.214636250079328
+M,2016Q4,Sanctions,-4.480963144905678
+M,2017Q1,Sanctions,-4.354569388526251
+M,2017Q2,Sanctions,-4.26107465435135
+M,2017Q3,Sanctions,-4.237743285117599
+M,2017Q4,Sanctions,-4.499806299605289
+M,2018Q1,Sanctions,-4.561950537601319
+M,2018Q2,Sanctions,-4.415616015510792
+M,2018Q3,Sanctions,-4.4192224466167715
+M,2018Q4,Sanctions,-4.30536024137085
+M,2019Q1,Sanctions,-4.841479107028285
+M,2019Q2,Sanctions,-4.707983820987758
+M,2019Q3,Sanctions,-4.567216103155392
+M,2019Q4,Sanctions,-4.421827958330551
+M,2020Q1,Sanctions,-4.358249974743142
+M,2020Q2,Sanctions,-4.213796254860128
+M,2020Q3,Sanctions,-4.225794894744441
+M,2020Q4,Sanctions,-4.295267202484672
+M,2021Q1,Sanctions,-4.294743804469765
+M,2021Q2,Sanctions,-4.237974956498861
+M,2021Q3,Sanctions,-4.2699979640086525
+M,2021Q4,Sanctions,-4.35449363372365
+M,2022Q1,Sanctions,-9.983294379555758
+M,2022Q2,Sanctions,-11.009793853721334
+M,2022Q3,Sanctions,-11.404328779314323
+M,2022Q4,Sanctions,-12.077009231618456
+M,2023Q1,Sanctions,-12.544988244119232
+M,2023Q2,Sanctions,-12.874477649707842
+M,2023Q3,Sanctions,-13.137851000780948
+M,2023Q4,Sanctions,-13.411861359496413
+M,2024Q1,Sanctions,-13.792555027914682
+M,2024Q2,Sanctions,-14.07933611615702
+M,2024Q3,Sanctions,-14.182466007896789
+M,2024Q4,Sanctions,-14.479093837732348
+M,2025Q1,Sanctions,-14.78306604306131
+M,2025Q2,Sanctions,-15.313629529619126
+M,2025Q3,Sanctions,-15.562941683165851
+M,2025Q4,Sanctions,-15.773521720350594
+M,2026Q1,Sanctions,-15.980752874454389
+M,2026Q2,Sanctions,-16.359007259840876
+M,2014Q2,"Enforcement, legal, volatility",-1.6753974768066735
+M,2014Q3,"Enforcement, legal, volatility",1.8043438428302747
+M,2014Q4,"Enforcement, legal, volatility",2.7199933712157263
+M,2015Q1,"Enforcement, legal, volatility",-4.2470922427228315
+M,2015Q2,"Enforcement, legal, volatility",0.14825836049087915
+M,2015Q3,"Enforcement, legal, volatility",3.7406220959207386
+M,2015Q4,"Enforcement, legal, volatility",3.844556126073273
+M,2016Q1,"Enforcement, legal, volatility",4.36189870188472
+M,2016Q2,"Enforcement, legal, volatility",4.569812722088796
+M,2016Q3,"Enforcement, legal, volatility",6.772659699031319
+M,2016Q4,"Enforcement, legal, volatility",6.852660136439155
+M,2017Q1,"Enforcement, legal, volatility",6.0155150178258
+M,2017Q2,"Enforcement, legal, volatility",7.141697876152321
+M,2017Q3,"Enforcement, legal, volatility",9.166476415606159
+M,2017Q4,"Enforcement, legal, volatility",9.929312312061718
+M,2018Q1,"Enforcement, legal, volatility",7.82587292648656
+M,2018Q2,"Enforcement, legal, volatility",8.32474411546762
+M,2018Q3,"Enforcement, legal, volatility",8.807677893123087
+M,2018Q4,"Enforcement, legal, volatility",8.175564692633131
+M,2019Q1,"Enforcement, legal, volatility",7.243715454736804
+M,2019Q2,"Enforcement, legal, volatility",8.580640123123148
+M,2019Q3,"Enforcement, legal, volatility",9.40578728097349
+M,2019Q4,"Enforcement, legal, volatility",8.554804478603414
+M,2020Q1,"Enforcement, legal, volatility",8.367859477033926
+M,2020Q2,"Enforcement, legal, volatility",12.063325954158795
+M,2020Q3,"Enforcement, legal, volatility",12.96130847772089
+M,2020Q4,"Enforcement, legal, volatility",12.063415501953514
+M,2021Q1,"Enforcement, legal, volatility",10.146920154913794
+M,2021Q2,"Enforcement, legal, volatility",9.907811776762617
+M,2021Q3,"Enforcement, legal, volatility",12.166946440520151
+M,2021Q4,"Enforcement, legal, volatility",8.457916179409006
+M,2022Q1,"Enforcement, legal, volatility",10.592639052142598
+M,2022Q2,"Enforcement, legal, volatility",0.46579660736897466
+M,2022Q3,"Enforcement, legal, volatility",14.444183120722156
+M,2022Q4,"Enforcement, legal, volatility",13.80228507089533
+M,2023Q1,"Enforcement, legal, volatility",14.818636778262258
+M,2023Q2,"Enforcement, legal, volatility",15.791144304543685
+M,2023Q3,"Enforcement, legal, volatility",16.99246029784154
+M,2023Q4,"Enforcement, legal, volatility",13.550329969271047
+M,2024Q1,"Enforcement, legal, volatility",12.084807003457103
+M,2024Q2,"Enforcement, legal, volatility",11.809439152871875
+M,2024Q3,"Enforcement, legal, volatility",11.87054350380651
+M,2024Q4,"Enforcement, legal, volatility",12.180137635423614
+M,2025Q1,"Enforcement, legal, volatility",8.076182872565202
+M,2025Q2,"Enforcement, legal, volatility",9.119411736485526
+M,2025Q3,"Enforcement, legal, volatility",9.385190689407697
+M,2025Q4,"Enforcement, legal, volatility",9.743924231030137
+M,2026Q1,"Enforcement, legal, volatility",5.966189426450266
+M,2026Q2,"Enforcement, legal, volatility",7.806738236745491
+M,2014Q2,"Capital controls, financial demand",-0.002503191621753957
+M,2014Q3,"Capital controls, financial demand",2.951879552652196e-06
+M,2014Q4,"Capital controls, financial demand",0.005445854676536129
+M,2015Q1,"Capital controls, financial demand",0.00028157152657309724
+M,2015Q2,"Capital controls, financial demand",-0.007073574410301929
+M,2015Q3,"Capital controls, financial demand",0.0002544823325004261
+M,2015Q4,"Capital controls, financial demand",-4.863623794984839e-05
+M,2016Q1,"Capital controls, financial demand",0.0030150573836587283
+M,2016Q2,"Capital controls, financial demand",-0.005583521644008694
+M,2016Q3,"Capital controls, financial demand",0.0019315178014980218
+M,2016Q4,"Capital controls, financial demand",-0.0021979554880307787
+M,2017Q1,"Capital controls, financial demand",-0.004053300461160684
+M,2017Q2,"Capital controls, financial demand",-0.00041128219528188497
+M,2017Q3,"Capital controls, financial demand",-0.000613912264412353
+M,2017Q4,"Capital controls, financial demand",-0.007247972408619256
+M,2018Q1,"Capital controls, financial demand",-0.0033775358247493535
+M,2018Q2,"Capital controls, financial demand",-0.005679311098779779
+M,2018Q3,"Capital controls, financial demand",-0.010332087928497467
+M,2018Q4,"Capital controls, financial demand",-0.010470761027371427
+M,2019Q1,"Capital controls, financial demand",-0.010870072872163614
+M,2019Q2,"Capital controls, financial demand",-0.017165979924006983
+M,2019Q3,"Capital controls, financial demand",-0.01977200780323197
+M,2019Q4,"Capital controls, financial demand",0.03344189062874387
+M,2020Q1,"Capital controls, financial demand",-0.2268995779361585
+M,2020Q2,"Capital controls, financial demand",0.22350744303236092
+M,2020Q3,"Capital controls, financial demand",-0.1020793062782026
+M,2020Q4,"Capital controls, financial demand",0.047530231017605735
+M,2021Q1,"Capital controls, financial demand",0.16146906205078404
+M,2021Q2,"Capital controls, financial demand",-0.12692654842777687
+M,2021Q3,"Capital controls, financial demand",0.027970170818027863
+M,2021Q4,"Capital controls, financial demand",-0.005621016292012101
+M,2022Q1,"Capital controls, financial demand",-0.2291581740081663
+M,2022Q2,"Capital controls, financial demand",-0.1718992247610085
+M,2022Q3,"Capital controls, financial demand",-0.04403120407858422
+M,2022Q4,"Capital controls, financial demand",0.15913880716210668
+M,2023Q1,"Capital controls, financial demand",0.002538983372044676
+M,2023Q2,"Capital controls, financial demand",-0.08481004649582448
+M,2023Q3,"Capital controls, financial demand",-0.06464273944151737
+M,2023Q4,"Capital controls, financial demand",0.018813673463059368
+M,2024Q1,"Capital controls, financial demand",0.32244124152398157
+M,2024Q2,"Capital controls, financial demand",-0.1046316490388349
+M,2024Q3,"Capital controls, financial demand",-0.06445177759452704
+M,2024Q4,"Capital controls, financial demand",-0.048152664138274966
+M,2025Q1,"Capital controls, financial demand",-0.07177924463069275
+M,2025Q2,"Capital controls, financial demand",-0.018729614552037532
+M,2025Q3,"Capital controls, financial demand",-0.012270243059174088
+M,2025Q4,"Capital controls, financial demand",-0.034809708014835815
+M,2026Q1,"Capital controls, financial demand",0.03793959688322187
+M,2026Q2,"Capital controls, financial demand",-0.03880061544968485
+M,2014Q2,Oil price,0.6717802699383126
+M,2014Q3,Oil price,0.47069134786819256
+M,2014Q4,Oil price,-2.0615437395054528
+M,2015Q1,Oil price,-5.231829160574657
+M,2015Q2,Oil price,-3.7582113495767584
+M,2015Q3,Oil price,-5.782913464119584
+M,2015Q4,Oil price,-7.183015817253386
+M,2016Q1,Oil price,-9.583311704685007
+M,2016Q2,Oil price,-6.787182139546092
+M,2016Q3,Oil price,-6.783671864070991
+M,2016Q4,Oil price,-5.918279210058711
+M,2017Q1,Oil price,-5.148308115018846
+M,2017Q2,Oil price,-5.760980252309297
+M,2017Q3,Oil price,-5.4401330124707945
+M,2017Q4,Oil price,-3.6726911227915084
+M,2018Q1,Oil price,-2.5812265240758365
+M,2018Q2,Oil price,-1.1821206626086564
+M,2018Q3,Oil price,-0.6740934648565251
+M,2018Q4,Oil price,-1.4534900580091727
+M,2019Q1,Oil price,-1.8849073929959972
+M,2019Q2,Oil price,-0.9481992136178552
+M,2019Q3,Oil price,-1.6623084883079517
+M,2019Q4,Oil price,-1.3984384829178071
+M,2020Q1,Oil price,-3.2797763908528794
+M,2020Q2,Oil price,-7.539899294317328
+M,2020Q3,Oil price,-5.026149281211428
+M,2020Q4,Oil price,-4.608336668404234
+M,2021Q1,Oil price,-1.4984364282824756
+M,2021Q2,Oil price,-0.11805972900302641
+M,2021Q3,Oil price,0.6725856115837376
+M,2021Q4,Oil price,1.7308986167647145
+M,2022Q1,Oil price,4.031191589742278
+M,2022Q2,Oil price,5.801861068567749
+M,2022Q3,Oil price,4.871827875854505
+M,2022Q4,Oil price,4.263127141763321
+M,2023Q1,Oil price,3.839378968900789
+M,2023Q2,Oil price,3.611343743593517
+M,2023Q3,Oil price,4.9017813270015775
+M,2023Q4,Oil price,4.868725882072047
+M,2024Q1,Oil price,5.054456502699249
+M,2024Q2,Oil price,5.75560766383644
+M,2024Q3,Oil price,5.325571016549816
+M,2024Q4,Oil price,4.954620684407236
+M,2025Q1,Oil price,5.3228968054702355
+M,2025Q2,Oil price,4.4029406305449585
+M,2025Q3,Oil price,4.754579358911997
+M,2025Q4,Oil price,4.139312919255296
+M,2026Q1,Oil price,6.457710959585819
+M,2026Q2,Oil price,8.976027159794942
+M,2014Q2,"Foreign demand, risk premium",1.7625960527770723
+M,2014Q3,"Foreign demand, risk premium",1.4559720156156548
+M,2014Q4,"Foreign demand, risk premium",-4.732327361407674
+M,2015Q1,"Foreign demand, risk premium",-10.8533356248389
+M,2015Q2,"Foreign demand, risk premium",-15.777745421881539
+M,2015Q3,"Foreign demand, risk premium",-17.98186271312641
+M,2015Q4,"Foreign demand, risk premium",-16.50455921343853
+M,2016Q1,"Foreign demand, risk premium",-16.964041250939708
+M,2016Q2,"Foreign demand, risk premium",-19.16470583861462
+M,2016Q3,"Foreign demand, risk premium",-14.928429130462046
+M,2016Q4,"Foreign demand, risk premium",-14.059807968212283
+M,2017Q1,"Foreign demand, risk premium",-9.672955924931474
+M,2017Q2,"Foreign demand, risk premium",-3.583632399210569
+M,2017Q3,"Foreign demand, risk premium",-4.231197139253013
+M,2017Q4,"Foreign demand, risk premium",-8.76714484612419
+M,2018Q1,"Foreign demand, risk premium",-5.028008657353304
+M,2018Q2,"Foreign demand, risk premium",-10.102739746559239
+M,2018Q3,"Foreign demand, risk premium",-14.647478036788014
+M,2018Q4,"Foreign demand, risk premium",-12.339038570623948
+M,2019Q1,"Foreign demand, risk premium",-7.928836695614682
+M,2019Q2,"Foreign demand, risk premium",-7.948186565839894
+M,2019Q3,"Foreign demand, risk premium",-4.980874645625045
+M,2019Q4,"Foreign demand, risk premium",-1.853066474629302
+M,2020Q1,"Foreign demand, risk premium",-3.664843314135095
+M,2020Q2,"Foreign demand, risk premium",-13.793954491762214
+M,2020Q3,"Foreign demand, risk premium",-13.092415254383196
+M,2020Q4,"Foreign demand, risk premium",-5.8999886958579895
+M,2021Q1,"Foreign demand, risk premium",-7.43989052621635
+M,2021Q2,"Foreign demand, risk premium",0.6660961676007259
+M,2021Q3,"Foreign demand, risk premium",-7.364634483524005
+M,2021Q4,"Foreign demand, risk premium",0.37662049694847344
+M,2022Q1,"Foreign demand, risk premium",-7.877500595162881
+M,2022Q2,"Foreign demand, risk premium",-12.000793261336664
+M,2022Q3,"Foreign demand, risk premium",-12.62302797851222
+M,2022Q4,"Foreign demand, risk premium",-1.6059079376570353
+M,2023Q1,"Foreign demand, risk premium",-0.8746806739113488
+M,2023Q2,"Foreign demand, risk premium",0.7993035371931426
+M,2023Q3,"Foreign demand, risk premium",-9.730918296216316
+M,2023Q4,"Foreign demand, risk premium",-5.929572252373532
+M,2024Q1,"Foreign demand, risk premium",2.0731390487990176
+M,2024Q2,"Foreign demand, risk premium",3.7313713393410275
+M,2024Q3,"Foreign demand, risk premium",7.801380157930491
+M,2024Q4,"Foreign demand, risk premium",8.733761232728213
+M,2025Q1,"Foreign demand, risk premium",11.448693415642994
+M,2025Q2,"Foreign demand, risk premium",20.440376187462423
+M,2025Q3,"Foreign demand, risk premium",19.354554645584052
+M,2025Q4,"Foreign demand, risk premium",23.66315938468343
+M,2026Q1,"Foreign demand, risk premium",21.903125158071532
+M,2026Q2,"Foreign demand, risk premium",21.211504919204607
+M,2014Q2,"Domestic (TFP, monetary)",2.8291461407813894
+M,2014Q3,"Domestic (TFP, monetary)",0.47068857380950646
+M,2014Q4,"Domestic (TFP, monetary)",-0.056590399910009206
+M,2015Q1,"Domestic (TFP, monetary)",-8.939386630757634
+M,2015Q2,"Domestic (TFP, monetary)",-15.768622526134555
+M,2015Q3,"Domestic (TFP, monetary)",-16.179354493642798
+M,2015Q4,"Domestic (TFP, monetary)",-16.28533824028406
+M,2016Q1,"Domestic (TFP, monetary)",-19.276884437925258
+M,2016Q2,"Domestic (TFP, monetary)",-14.676966077917092
+M,2016Q3,"Domestic (TFP, monetary)",-11.683514047336272
+M,2016Q4,"Domestic (TFP, monetary)",-9.953620524635745
+M,2017Q1,"Domestic (TFP, monetary)",-7.771717388510757
+M,2017Q2,"Domestic (TFP, monetary)",-5.5777570914020895
+M,2017Q3,"Domestic (TFP, monetary)",-3.0964990156087273
+M,2017Q4,"Domestic (TFP, monetary)",1.344218012181732
+M,2018Q1,"Domestic (TFP, monetary)",1.2006485538269678
+M,2018Q2,"Domestic (TFP, monetary)",4.186707955388943
+M,2018Q3,"Domestic (TFP, monetary)",3.410586000001856
+M,2018Q4,"Domestic (TFP, monetary)",0.973580715446447
+M,2019Q1,"Domestic (TFP, monetary)",1.8208293846243966
+M,2019Q2,"Domestic (TFP, monetary)",1.8251959340412565
+M,2019Q3,"Domestic (TFP, monetary)",-0.4055153749519944
+M,2019Q4,"Domestic (TFP, monetary)",-0.637030873205892
+M,2020Q1,"Domestic (TFP, monetary)",-1.696109539958487
+M,2020Q2,"Domestic (TFP, monetary)",0.08330417389696135
+M,2020Q3,"Domestic (TFP, monetary)",2.360853381281683
+M,2020Q4,"Domestic (TFP, monetary)",3.4860862087260847
+M,2021Q1,"Domestic (TFP, monetary)",9.520715921034295
+M,2021Q2,"Domestic (TFP, monetary)",11.485910665311366
+M,2021Q3,"Domestic (TFP, monetary)",14.962304363330388
+M,2021Q4,"Domestic (TFP, monetary)",11.842893823365678
+M,2022Q1,"Domestic (TFP, monetary)",17.813500006609175
+M,2022Q2,"Domestic (TFP, monetary)",1.0908963946542727
+M,2022Q3,"Domestic (TFP, monetary)",3.700452479376585
+M,2022Q4,"Domestic (TFP, monetary)",5.278386985131524
+M,2023Q1,"Domestic (TFP, monetary)",10.301150959316113
+M,2023Q2,"Domestic (TFP, monetary)",6.555068907931637
+M,2023Q3,"Domestic (TFP, monetary)",9.826078442687162
+M,2023Q4,"Domestic (TFP, monetary)",3.8704362091533
+M,2024Q1,"Domestic (TFP, monetary)",0.4616142455976186
+M,2024Q2,"Domestic (TFP, monetary)",-1.3527573454389945
+M,2024Q3,"Domestic (TFP, monetary)",1.17604209727763
+M,2024Q4,"Domestic (TFP, monetary)",1.6238233641555948
+M,2025Q1,"Domestic (TFP, monetary)",-3.2522381886387333
+M,2025Q2,"Domestic (TFP, monetary)",-7.446514187715786
+M,2025Q3,"Domestic (TFP, monetary)",-7.98022368701864
+M,2025Q4,"Domestic (TFP, monetary)",-5.253950859265778
+M,2026Q1,"Domestic (TFP, monetary)",-1.9602837152986257
+M,2026Q2,"Domestic (TFP, monetary)",2.3789059190140427
+M,2014Q2,Initial values,16.77865984425156
+M,2014Q2,Total (smoothed),20.877663613657294
+M,2014Q3,Initial values,14.009978895634921
+M,2014Q3,Total (smoothed),15.203282217841101
+M,2014Q4,Initial values,12.050716803987768
+M,2014Q4,Total (smoothed),4.799118989181537
+M,2015Q1,Initial values,10.627602537905181
+M,2015Q1,Total (smoothed),-22.00944864399109
+M,2015Q2,Initial values,9.563121222285755
+M,2015Q2,Total (smoothed),-28.840313965438767
+M,2015Q3,Initial values,8.741343319168823
+M,2015Q3,Total (smoothed),-30.8233663570263
+M,2015Q4,Initial values,8.086066547767844
+M,2015Q4,Total (smoothed),-31.364920711581256
+M,2016Q1,Initial values,7.546811425132481
+M,2016Q1,Total (smoothed),-37.147341405416924
+M,2016Q2,Initial values,7.089830396057109
+M,2016Q2,Total (smoothed),-31.99965606779724
+M,2016Q3,Initial values,6.692320946693109
+M,2016Q3,Total (smoothed),-24.143339128422706
+M,2016Q4,Initial values,6.338689027634348
+M,2016Q4,Total (smoothed),-21.223519639226947
+M,2017Q1,Initial values,6.018126771172483
+M,2017Q1,Total (smoothed),-14.917962328450209
+M,2017Q2,Initial values,5.723034523771727
+M,2017Q2,Total (smoothed),-6.319123279544539
+M,2017Q3,Initial values,5.447986749833999
+M,2017Q3,Total (smoothed),-2.391723199274388
+M,2017Q4,Initial values,5.189049464488022
+M,2017Q4,Total (smoothed),-0.4843104521981376
+M,2018Q1,Initial values,4.94332583421122
+M,2018Q1,Total (smoothed),1.795284059669539
+M,2018Q2,Initial values,4.708650643766688
+M,2018Q2,Total (smoothed),1.5139469788457853
+M,2018Q3,Initial values,4.483382503877731
+M,2018Q3,Total (smoothed),-3.0494796391871324
+M,2018Q4,Initial values,4.266260720135797
+M,2018Q4,Total (smoothed),-4.692953502815969
+M,2019Q1,Initial values,4.056305324220399
+M,2019Q1,Total (smoothed),-1.5452431049295274
+M,2019Q2,Initial values,3.8527462182357706
+M,2019Q2,Total (smoothed),0.6370466950306622
+M,2019Q3,Initial values,3.6549721900510876
+M,2019Q3,Total (smoothed),1.4250728511809627
+M,2019Q4,Initial values,3.4624936712590073
+M,2019Q4,Total (smoothed),3.7403762514076115
+M,2020Q1,Initial values,3.274915135781756
+M,2020Q1,Total (smoothed),-1.5831041848100802
+M,2020Q2,Initial values,3.0919143635856297
+M,2020Q2,Total (smoothed),-10.08559810626592
+M,2020Q3,Initial values,2.913226668294623
+M,2020Q3,Total (smoothed),-4.211050209320068
+M,2020Q4,Initial values,2.738632768641022
+M,2020Q4,Total (smoothed),3.532072143591331
+M,2021Q1,Initial values,2.567949373762254
+M,2021Q1,Total (smoothed),9.163983752792536
+M,2021Q2,Initial values,2.4010218171360704
+M,2021Q2,Total (smoothed),19.97787919288112
+M,2021Q3,Initial values,2.237718255969331
+M,2021Q3,Total (smoothed),18.43289239468898
+M,2021Q4,Initial values,2.0779250797357633
+M,2021Q4,Total (smoothed),20.12613954620797
+M,2022Q1,Initial values,1.9215432613194614
+M,2022Q1,Total (smoothed),16.268920761086704
+M,2022Q2,Initial values,1.7684854487035009
+M,2022Q2,Total (smoothed),-14.05544682052451
+M,2022Q3,Initial values,1.6186736421825272
+M,2022Q3,Total (smoothed),0.5637491562306469
+M,2022Q4,Initial values,1.4720373369171724
+M,2022Q4,Total (smoothed),11.292058172593965
+M,2023Q1,Initial values,1.3285120368109518
+M,2023Q1,Total (smoothed),16.870548808631575
+M,2023Q2,Initial values,1.1880380656033367
+M,2023Q2,Total (smoothed),14.985610862661654
+M,2023Q3,Initial values,1.0505596164022353
+M,2023Q3,Total (smoothed),9.837467647493732
+M,2023Q4,Initial values,0.916023992799288
+M,2023Q4,Total (smoothed),3.882896114888795
+M,2024Q1,Initial values,0.7843810040665331
+M,2024Q1,Total (smoothed),6.98828401822882
+M,2024Q2,Initial values,0.6555824843240466
+M,2024Q2,Total (smoothed),6.41527552973854
+M,2024Q3,Initial values,0.5295819114447124
+M,2024Q3,Total (smoothed),12.456200901517848
+M,2024Q4,Initial values,0.40633410615828003
+M,2024Q4,Total (smoothed),13.371430521002313
+M,2025Q1,Initial values,0.28579499558238064
+M,2025Q1,Total (smoothed),7.026484612930073
+M,2025Q2,Initial values,0.1679214284383566
+M,2025Q2,Total (smoothed),11.351776651044315
+M,2025Q3,Initial values,0.05267103165412281
+M,2025Q3,Total (smoothed),9.9915601123142
+M,2025Q4,Initial values,-0.05999789996987207
+M,2025Q4,Total (smoothed),16.42411634736778
+M,2026Q1,Initial values,-0.17012648775718098
+M,2026Q1,Total (smoothed),16.253802063480645
+M,2026Q2,Initial values,-0.27775533224630433
+M,2026Q2,Total (smoothed),23.697613027222225
+p,2014Q2,Sanctions,-0.0507955627730101
+p,2014Q3,Sanctions,0.29986613216551
+p,2014Q4,Sanctions,0.29828893008166224
+p,2015Q1,Sanctions,0.3102352809400534
+p,2015Q2,Sanctions,0.28679188852173954
+p,2015Q3,Sanctions,0.28987629633772954
+p,2015Q4,Sanctions,0.27773389001642723
+p,2016Q1,Sanctions,0.26193308649655955
+p,2016Q2,Sanctions,0.23520801423808382
+p,2016Q3,Sanctions,0.34846427023755505
+p,2016Q4,Sanctions,0.3655772068449528
+p,2017Q1,Sanctions,0.3437611570243407
+p,2017Q2,Sanctions,0.32678934844023344
+p,2017Q3,Sanctions,0.3179266467952424
+p,2017Q4,Sanctions,0.3379658160083457
+p,2018Q1,Sanctions,0.3375484138497007
+p,2018Q2,Sanctions,0.3167858520502529
+p,2018Q3,Sanctions,0.31198392209700876
+p,2018Q4,Sanctions,0.2958591962793642
+p,2019Q1,Sanctions,0.34480573398856595
+p,2019Q2,Sanctions,0.3253516424890018
+p,2019Q3,Sanctions,0.3062494722362805
+p,2019Q4,Sanctions,0.28762011365013634
+p,2020Q1,Sanctions,0.277892512993356
+p,2020Q2,Sanctions,0.26050138435654197
+p,2020Q3,Sanctions,0.25923681013491917
+p,2020Q4,Sanctions,0.26354747570264236
+p,2021Q1,Sanctions,0.26060911347043586
+p,2021Q2,Sanctions,0.25214851810219957
+p,2021Q3,Sanctions,0.25276316080979994
+p,2021Q4,Sanctions,0.25844439497894584
+p,2022Q1,Sanctions,0.8123769838181256
+p,2022Q2,Sanctions,0.8868566372187371
+p,2022Q3,Sanctions,0.8982287473894269
+p,2022Q4,Sanctions,0.9391814929104567
+p,2023Q1,Sanctions,0.9602697586286858
+p,2023Q2,Sanctions,0.9687347316386544
+p,2023Q3,Sanctions,0.9720493523907208
+p,2023Q4,Sanctions,0.9777777690744484
+p,2024Q1,Sanctions,0.9950858381592074
+p,2024Q2,Sanctions,1.0034443945170306
+p,2024Q3,Sanctions,0.9942728387210152
+p,2024Q4,Sanctions,1.0055321117740914
+p,2025Q1,Sanctions,1.017736072308493
+p,2025Q2,Sanctions,1.0524873481825225
+p,2025Q3,Sanctions,1.05852340168195
+p,2025Q4,Sanctions,1.0611668230256257
+p,2026Q1,Sanctions,1.0639933815548794
+p,2026Q2,Sanctions,1.0841722658348765
+p,2014Q2,"Enforcement, legal, volatility",-0.027199792338449793
+p,2014Q3,"Enforcement, legal, volatility",0.02235323859874785
+p,2014Q4,"Enforcement, legal, volatility",0.0457780854865163
+p,2015Q1,"Enforcement, legal, volatility",-0.05655209731248925
+p,2015Q2,"Enforcement, legal, volatility",-0.00527657388221145
+p,2015Q3,"Enforcement, legal, volatility",0.05487749833291085
+p,2015Q4,"Enforcement, legal, volatility",0.07250403360154395
+p,2016Q1,"Enforcement, legal, volatility",0.09380521283455638
+p,2016Q2,"Enforcement, legal, volatility",0.10925237706876899
+p,2016Q3,"Enforcement, legal, volatility",0.15524267728044683
+p,2016Q4,"Enforcement, legal, volatility",0.17338225105498076
+p,2017Q1,"Enforcement, legal, volatility",0.17331470514445435
+p,2017Q2,"Enforcement, legal, volatility",0.19868066362641773
+p,2017Q3,"Enforcement, legal, volatility",0.24137152360794623
+p,2017Q4,"Enforcement, legal, volatility",0.2693941213902219
+p,2018Q1,"Enforcement, legal, volatility",0.2505947365238115
+p,2018Q2,"Enforcement, legal, volatility",0.2618959530572983
+p,2018Q3,"Enforcement, legal, volatility",0.2739138943966977
+p,2018Q4,"Enforcement, legal, volatility",0.2685854487295774
+p,2019Q1,"Enforcement, legal, volatility",0.25436984916087835
+p,2019Q2,"Enforcement, legal, volatility",0.2723738785497917
+p,2019Q3,"Enforcement, legal, volatility",0.28763455067035
+p,2019Q4,"Enforcement, legal, volatility",0.27793606591117553
+p,2020Q1,"Enforcement, legal, volatility",0.2745805621720947
+p,2020Q2,"Enforcement, legal, volatility",0.3311496296748605
+p,2020Q3,"Enforcement, legal, volatility",0.3604690112429725
+p,2020Q4,"Enforcement, legal, volatility",0.3604266765477128
+p,2021Q1,"Enforcement, legal, volatility",0.338126545249409
+p,2021Q2,"Enforcement, legal, volatility",0.3368302926403465
+p,2021Q3,"Enforcement, legal, volatility",0.3737890884239402
+p,2021Q4,"Enforcement, legal, volatility",0.32345596959200723
+p,2022Q1,"Enforcement, legal, volatility",0.35101304438037645
+p,2022Q2,"Enforcement, legal, volatility",0.18765193263905264
+p,2022Q3,"Enforcement, legal, volatility",0.371586505703449
+p,2022Q4,"Enforcement, legal, volatility",0.38207817886729695
+p,2023Q1,"Enforcement, legal, volatility",0.41406349112136354
+p,2023Q2,"Enforcement, legal, volatility",0.44573957541026
+p,2023Q3,"Enforcement, legal, volatility",0.48053300336815724
+p,2023Q4,"Enforcement, legal, volatility",0.4411723582134806
+p,2024Q1,"Enforcement, legal, volatility",0.41727216334316125
+p,2024Q2,"Enforcement, legal, volatility",0.41121122463812726
+p,2024Q3,"Enforcement, legal, volatility",0.40996175929208606
+p,2024Q4,"Enforcement, legal, volatility",0.4135634646293635
+p,2025Q1,"Enforcement, legal, volatility",0.34733015737191897
+p,2025Q2,"Enforcement, legal, volatility",0.3480690649739638
+p,2025Q3,"Enforcement, legal, volatility",0.34378121907553255
+p,2025Q4,"Enforcement, legal, volatility",0.34390222609104343
+p,2026Q1,"Enforcement, legal, volatility",0.2797855564836954
+p,2026Q2,"Enforcement, legal, volatility",0.29192298436343267
+p,2014Q2,"Capital controls, financial demand",0.011484710712892731
+p,2014Q3,"Capital controls, financial demand",-0.0012445694942554279
+p,2014Q4,"Capital controls, financial demand",-0.02629968523857728
+p,2015Q1,"Capital controls, financial demand",9.26357445894325e-05
+p,2015Q2,"Capital controls, financial demand",0.034138906962964004
+p,2015Q3,"Capital controls, financial demand",-0.002945791806483044
+p,2015Q4,"Capital controls, financial demand",-0.0014819878817655715
+p,2016Q1,"Capital controls, financial demand",-0.01561909028179032
+p,2016Q2,"Capital controls, financial demand",0.025402012617657697
+p,2016Q3,"Capital controls, financial demand",-0.011808044873637161
+p,2016Q4,"Capital controls, financial demand",0.008124618586414823
+p,2017Q1,"Capital controls, financial demand",0.01566039472433817
+p,2017Q2,"Capital controls, financial demand",-0.0029917797670417244
+p,2017Q3,"Capital controls, financial demand",-0.002201378527646892
+p,2017Q4,"Capital controls, financial demand",0.02813782344174331
+p,2018Q1,"Capital controls, financial demand",0.006997747130642895
+p,2018Q2,"Capital controls, financial demand",0.016105575877084867
+p,2018Q3,"Capital controls, financial demand",0.03498769496331135
+p,2018Q4,"Capital controls, financial demand",0.03091515208704866
+p,2019Q1,"Capital controls, financial demand",0.028018361767478413
+p,2019Q2,"Capital controls, financial demand",0.05216051586728459
+p,2019Q3,"Capital controls, financial demand",0.05644149890822393
+p,2019Q4,"Capital controls, financial demand",-0.19718412130028182
+p,2020Q1,"Capital controls, financial demand",1.0176018121173165
+p,2020Q2,"Capital controls, financial demand",-1.162335389289207
+p,2020Q3,"Capital controls, financial demand",0.4432269892910754
+p,2020Q4,"Capital controls, financial demand",-0.29046479034745704
+p,2021Q1,"Capital controls, financial demand",-0.788833484682001
+p,2021Q2,"Capital controls, financial demand",0.6199640599640417
+p,2021Q3,"Capital controls, financial demand",-0.1481552447703604
+p,2021Q4,"Capital controls, financial demand",0.02323791071697253
+p,2022Q1,"Capital controls, financial demand",1.0147422569282734
+p,2022Q2,"Capital controls, financial demand",0.612475495484128
+p,2022Q3,"Capital controls, financial demand",0.02450290620003453
+p,2022Q4,"Capital controls, financial demand",-0.9313463451228817
+p,2023Q1,"Capital controls, financial demand",-0.13176414915872892
+p,2023Q2,"Capital controls, financial demand",0.27776063307096227
+p,2023Q3,"Capital controls, financial demand",0.15144399010307816
+p,2023Q4,"Capital controls, financial demand",-0.33612449922034704
+p,2024Q1,"Capital controls, financial demand",-1.7212203281106306
+p,2024Q2,"Capital controls, financial demand",0.4237869943511765
+p,2024Q3,"Capital controls, financial demand",0.2553598232459133
+p,2024Q4,"Capital controls, financial demand",0.1699221218634318
+p,2025Q1,"Capital controls, financial demand",0.26988328466513595
+p,2025Q2,"Capital controls, financial demand",0.016793901352407298
+p,2025Q3,"Capital controls, financial demand",0.00041483036862448677
+p,2025Q4,"Capital controls, financial demand",0.12911423665493055
+p,2026Q1,"Capital controls, financial demand",-0.21741288845412557
+p,2026Q2,"Capital controls, financial demand",0.15845249898925753
+p,2014Q2,Oil price,-0.03183522386477135
+p,2014Q3,Oil price,-0.017792710795854216
+p,2014Q4,Oil price,0.10473807727796633
+p,2015Q1,Oil price,0.24015925828774617
+p,2015Q2,Oil price,0.13631446844380354
+p,2015Q3,Oil price,0.21287663700932952
+p,2015Q4,Oil price,0.24877040461293878
+p,2016Q1,Oil price,0.32668302685021566
+p,2016Q2,Oil price,0.14689791090465215
+p,2016Q3,Oil price,0.12441712257792034
+p,2016Q4,Oil price,0.06365729920944457
+p,2017Q1,Oil price,0.01540429028587544
+p,2017Q2,Oil price,0.038900804632055835
+p,2017Q3,Oil price,0.014260774627418418
+p,2017Q4,Oil price,-0.07595443899340232
+p,2018Q1,Oil price,-0.12182390967313873
+p,2018Q2,Oil price,-0.17618601704649534
+p,2018Q3,Oil price,-0.18093173440161495
+p,2018Q4,Oil price,-0.12419808351826717
+p,2019Q1,Oil price,-0.09208134290936408
+p,2019Q2,Oil price,-0.12934576971709758
+p,2019Q3,Oil price,-0.08304472976518276
+p,2019Q4,Oil price,-0.08956755756557051
+p,2020Q1,Oil price,0.006613947479134383
+p,2020Q2,Oil price,0.2020208430015377
+p,2020Q3,Oil price,0.048838809571136094
+p,2020Q4,Oil price,0.016725512049000243
+p,2021Q1,Oil price,-0.13850830282027524
+p,2021Q2,Oil price,-0.18990655252779365
+p,2021Q3,Oil price,-0.2061836235217105
+p,2021Q4,Oil price,-0.23285691930999985
+p,2022Q1,Oil price,-0.3145204360648932
+p,2022Q2,Oil price,-0.3593215033490825
+p,2022Q3,Oil price,-0.2694819577972608
+p,2022Q4,Oil price,-0.2071548836877653
+p,2023Q1,Oil price,-0.16185332263527835
+p,2023Q2,Oil price,-0.1316180254790914
+p,2023Q3,Oil price,-0.1769844351360984
+p,2023Q4,Oil price,-0.1525678226452216
+p,2024Q1,Oil price,-0.1413573098254987
+p,2024Q2,Oil price,-0.15552959482946707
+p,2024Q3,Oil price,-0.11345738016707864
+p,2024Q4,Oil price,-0.07952108384577718
+p,2025Q1,Oil price,-0.084800466395106
+p,2025Q2,Oil price,-0.027680424143562716
+p,2025Q3,Oil price,-0.03834603310077746
+p,2025Q4,Oil price,-0.0011414393584821374
+p,2026Q1,Oil price,-0.10774655665793961
+p,2026Q2,Oil price,-0.20826719921796516
+p,2014Q2,"Foreign demand, risk premium",0.6010500091341334
+p,2014Q3,"Foreign demand, risk premium",0.481659589720542
+p,2014Q4,"Foreign demand, risk premium",-0.23545172747434506
+p,2015Q1,"Foreign demand, risk premium",-0.30018777019964665
+p,2015Q2,"Foreign demand, risk premium",0.4289062622533609
+p,2015Q3,"Foreign demand, risk premium",-0.1825238823239392
+p,2015Q4,"Foreign demand, risk premium",-0.16041811983039822
+p,2016Q1,"Foreign demand, risk premium",-0.36343114557108047
+p,2016Q2,"Foreign demand, risk premium",0.13556378361202737
+p,2016Q3,"Foreign demand, risk premium",0.10950747661961241
+p,2016Q4,"Foreign demand, risk premium",0.17141961685703916
+p,2017Q1,"Foreign demand, risk premium",0.33146005646211224
+p,2017Q2,"Foreign demand, risk premium",0.26679717832726096
+p,2017Q3,"Foreign demand, risk premium",0.049931133331720404
+p,2017Q4,"Foreign demand, risk premium",0.10271989718220016
+p,2018Q1,"Foreign demand, risk premium",0.14095985035774802
+p,2018Q2,"Foreign demand, risk premium",-0.11913756709014041
+p,2018Q3,"Foreign demand, risk premium",-0.18166451503189895
+p,2018Q4,"Foreign demand, risk premium",-0.1541118709830334
+p,2019Q1,"Foreign demand, risk premium",-0.02716891917431049
+p,2019Q2,"Foreign demand, risk premium",-0.018052308139176125
+p,2019Q3,"Foreign demand, risk premium",-0.09006821499394557
+p,2019Q4,"Foreign demand, risk premium",-0.0948282279040831
+p,2020Q1,"Foreign demand, risk premium",-0.06556548854753962
+p,2020Q2,"Foreign demand, risk premium",0.16309113640789252
+p,2020Q3,"Foreign demand, risk premium",-0.10826300689718628
+p,2020Q4,"Foreign demand, risk premium",-0.35447152912169777
+p,2021Q1,"Foreign demand, risk premium",-0.1982573643414331
+p,2021Q2,"Foreign demand, risk premium",-0.4321548764830506
+p,2021Q3,"Foreign demand, risk premium",-0.23127040530115767
+p,2021Q4,"Foreign demand, risk premium",-0.27784001913131334
+p,2022Q1,"Foreign demand, risk premium",-0.6733333026954504
+p,2022Q2,"Foreign demand, risk premium",1.1040088106356416
+p,2022Q3,"Foreign demand, risk premium",0.9396097489820436
+p,2022Q4,"Foreign demand, risk premium",0.4109377920415611
+p,2023Q1,"Foreign demand, risk premium",-0.156282054248556
+p,2023Q2,"Foreign demand, risk premium",-0.5719066198853411
+p,2023Q3,"Foreign demand, risk premium",-0.8423663606628048
+p,2023Q4,"Foreign demand, risk premium",-0.5755974245862405
+p,2024Q1,"Foreign demand, risk premium",-0.5335537011276372
+p,2024Q2,"Foreign demand, risk premium",-0.48065183893707464
+p,2024Q3,"Foreign demand, risk premium",-0.4008535839854957
+p,2024Q4,"Foreign demand, risk premium",-0.7694816196993557
+p,2025Q1,"Foreign demand, risk premium",-0.261389563559338
+p,2025Q2,"Foreign demand, risk premium",0.11772880684749265
+p,2025Q3,"Foreign demand, risk premium",0.10277436733845892
+p,2025Q4,"Foreign demand, risk premium",0.026442198902494565
+p,2026Q1,"Foreign demand, risk premium",0.20987882527343807
+p,2026Q2,"Foreign demand, risk premium",0.19361428380965115
+p,2014Q2,"Domestic (TFP, monetary)",0.03141792623636891
+p,2014Q3,"Domestic (TFP, monetary)",0.011754828046803023
+p,2014Q4,"Domestic (TFP, monetary)",-0.030945701908195407
+p,2015Q1,"Domestic (TFP, monetary)",-0.37928276292796526
+p,2015Q2,"Domestic (TFP, monetary)",-0.3413261942279797
+p,2015Q3,"Domestic (TFP, monetary)",-0.34955844722606016
+p,2015Q4,"Domestic (TFP, monetary)",-0.37204893836407277
+p,2016Q1,"Domestic (TFP, monetary)",-0.4628307706475566
+p,2016Q2,"Domestic (TFP, monetary)",-0.28696353681513986
+p,2016Q3,"Domestic (TFP, monetary)",-0.21111276462827136
+p,2016Q4,"Domestic (TFP, monetary)",-0.1728633515588285
+p,2017Q1,"Domestic (TFP, monetary)",-0.13256667491492977
+p,2017Q2,"Domestic (TFP, monetary)",-0.08528940136906199
+p,2017Q3,"Domestic (TFP, monetary)",-0.008046795965760502
+p,2017Q4,"Domestic (TFP, monetary)",0.102563735367452
+p,2018Q1,"Domestic (TFP, monetary)",0.05355362180105599
+p,2018Q2,"Domestic (TFP, monetary)",0.12257186896424463
+p,2018Q3,"Domestic (TFP, monetary)",0.10901166431660093
+p,2018Q4,"Domestic (TFP, monetary)",0.027593388008353526
+p,2019Q1,"Domestic (TFP, monetary)",0.012128540437350474
+p,2019Q2,"Domestic (TFP, monetary)",0.06048815701774976
+p,2019Q3,"Domestic (TFP, monetary)",0.013000816209534607
+p,2019Q4,"Domestic (TFP, monetary)",-0.011049300389528678
+p,2020Q1,"Domestic (TFP, monetary)",-0.06661819762415847
+p,2020Q2,"Domestic (TFP, monetary)",-0.013696628608022537
+p,2020Q3,"Domestic (TFP, monetary)",0.06872235455386512
+p,2020Q4,"Domestic (TFP, monetary)",0.0597840488388124
+p,2021Q1,"Domestic (TFP, monetary)",0.19496825385447691
+p,2021Q2,"Domestic (TFP, monetary)",0.24466398388201835
+p,2021Q3,"Domestic (TFP, monetary)",0.38537883252651745
+p,2021Q4,"Domestic (TFP, monetary)",0.25191406122513443
+p,2022Q1,"Domestic (TFP, monetary)",0.39056526327729507
+p,2022Q2,"Domestic (TFP, monetary)",-0.08548517044457452
+p,2022Q3,"Domestic (TFP, monetary)",0.21623372493255857
+p,2022Q4,"Domestic (TFP, monetary)",0.15747451557978967
+p,2023Q1,"Domestic (TFP, monetary)",0.2225131375682427
+p,2023Q2,"Domestic (TFP, monetary)",0.1360887609921998
+p,2023Q3,"Domestic (TFP, monetary)",0.2471135385705852
+p,2023Q4,"Domestic (TFP, monetary)",0.0830141043228741
+p,2024Q1,"Domestic (TFP, monetary)",-0.008661739004136557
+p,2024Q2,"Domestic (TFP, monetary)",-0.033599244518722975
+p,2024Q3,"Domestic (TFP, monetary)",0.03592349008831948
+p,2024Q4,"Domestic (TFP, monetary)",0.044629708080701255
+p,2025Q1,"Domestic (TFP, monetary)",-0.10530187978985836
+p,2025Q2,"Domestic (TFP, monetary)",-0.15073426818703156
+p,2025Q3,"Domestic (TFP, monetary)",-0.16246893505009252
+p,2025Q4,"Domestic (TFP, monetary)",-0.11456323764554724
+p,2026Q1,"Domestic (TFP, monetary)",-0.07949406020839492
+p,2026Q2,"Domestic (TFP, monetary)",0.08704821816380662
+p,2014Q2,Initial values,-1.7071388766220608
+p,2014Q2,Total (smoothed),-1.1730168095148972
+p,2014Q3,Initial values,-1.67408689399932
+p,2014Q3,Total (smoothed),-0.8774903857578269
+p,2014Q4,Initial values,-1.6288174406575384
+p,2014Q4,Total (smoothed),-1.4727094624325112
+p,2015Q1,Initial values,-1.5778822011031
+p,2015Q1,Total (smoothed),-1.763417656570812
+p,2015Q2,Initial values,-1.5251484443601389
+p,2015Q2,Total (smoothed),-0.9855996862884621
+p,2015Q3,Initial values,-1.4728291513308023
+p,2015Q3,Total (smoothed),-1.4502268410073147
+p,2015Q4,Initial values,-1.4221280499271933
+p,2015Q4,Total (smoothed),-1.35706876777252
+p,2016Q1,Initial values,-1.3736417256584361
+p,2016Q1,Total (smoothed),-1.533101405977532
+p,2016Q2,Initial values,-1.3276088267466999
+p,2016Q2,Total (smoothed),-0.9622482651206496
+p,2016Q3,Initial values,-1.2840632977059376
+p,2016Q3,Total (smoothed),-0.7693525604923116
+p,2016Q4,Initial values,-1.2429275976173535
+p,2016Q4,Total (smoothed),-0.6336299566233499
+p,2017Q1,Initial values,-1.2040685686738755
+p,2017Q1,Total (smoothed),-0.4570346399476842
+p,2017Q2,Initial values,-1.1673302083811379
+p,2017Q2,Total (smoothed),-0.4244433944912737
+p,2017Q3,Initial values,-1.1325522810448536
+p,2017Q3,Total (smoothed),-0.5193103771759334
+p,2017Q4,Initial values,-1.099580347908624
+p,2017Q4,Total (smoothed),-0.3347533935120633
+p,2018Q1,Initial values,-1.0682706813375844
+p,2018Q1,Total (smoothed),-0.4004402213477641
+p,2018Q2,Initial values,-1.0384922004311983
+p,2018Q2,Total (smoothed),-0.6164565346189534
+p,2018Q3,Initial values,-1.010126734004272
+p,2018Q3,Total (smoothed),-0.6428258076641671
+p,2018Q4,Initial values,-0.9830683986166058
+p,2018Q4,Total (smoothed),-0.6384251680135624
+p,2019Q1,Initial values,-0.9572225581589735
+p,2019Q1,Total (smoothed),-0.4371503348883749
+p,2019Q2,Initial values,-0.9325046339991178
+p,2019Q2,Total (smoothed),-0.36952851793156344
+p,2019Q3,Initial values,-0.9088389145000064
+p,2019Q3,Total (smoothed),-0.4186255212347457
+p,2019Q4,Initial values,-0.8861574406288159
+p,2019Q4,Total (smoothed),-0.7132304682269681
+p,2020Q1,Initial values,-0.8643990020128695
+p,2020Q1,Total (smoothed),0.5801061465773341
+p,2020Q2,Initial values,-0.8435082536580932
+p,2020Q2,Total (smoothed),-1.06277727811449
+p,2020Q3,Initial values,-0.8234349504428542
+p,2020Q3,Total (smoothed),0.24879601745392763
+p,2020Q4,Initial values,-0.8041332899754777
+p,2020Q4,Total (smoothed),-0.7485858963064648
+p,2021Q1,Initial values,-0.7855613517090811
+p,2021Q1,Total (smoothed),-1.1174565909784688
+p,2021Q2,Initial values,-0.767680619663774
+p,2021Q2,Total (smoothed),0.06386480591398784
+p,2021Q3,Initial values,-0.7504555767029287
+p,2021Q3,Total (smoothed),-0.32413376853589976
+p,2021Q4,Initial values,-0.7338533594486965
+p,2021Q4,Total (smoothed),-0.38749796137694953
+p,2022Q1,Initial values,-0.7178434642578764
+p,2022Q1,Total (smoothed),0.8630003453858506
+p,2022Q2,Initial values,-0.7023974960223032
+p,2022Q2,Total (smoothed),1.6437887061615988
+p,2022Q3,Initial values,-0.687488952810532
+p,2022Q3,Total (smoothed),1.4931907225997199
+p,2022Q4,Initial values,-0.67309304048599
+p,2022Q4,Total (smoothed),0.07807771010246754
+p,2023Q1,Initial values,-0.6591865124084166
+p,2023Q1,Total (smoothed),0.4877603488673116
+p,2023Q2,Initial values,-0.645747530153642
+p,2023Q2,Total (smoothed),0.4790515255940019
+p,2023Q3,Initial values,-0.6327555418844835
+p,2023Q3,Total (smoothed),0.19903354674915466
+p,2023Q4,Initial values,-0.6201911755874157
+p,2023Q4,Total (smoothed),-0.18251669042842167
+p,2024Q1,Initial values,-0.6080361448721483
+p,2024Q1,Total (smoothed),-1.6004712214376826
+p,2024Q2,Initial values,-0.5962731654296097
+p,2024Q2,Total (smoothed),0.5723887697914604
+p,2024Q3,Initial values,-0.5848858805715362
+p,2024Q3,Total (smoothed),0.5963210666232236
+p,2024Q4,Initial values,-0.5738587945439545
+p,2024Q4,Total (smoothed),0.21078590825850074
+p,2025Q1,Initial values,-0.563177212527811
+p,2025Q1,Total (smoothed),0.6202803920734344
+p,2025Q2,Initial values,-0.5528271864210298
+p,2025Q2,Total (smoothed),0.8038372426047623
+p,2025Q3,Initial values,-0.5427954656448516
+p,2025Q3,Total (smoothed),0.7618833846688449
+p,2025Q4,Initial values,-0.5330694523393494
+p,2025Q4,Total (smoothed),0.9118513553307152
+p,2026Q1,Initial values,-0.5236371604131713
+p,2026Q1,Total (smoothed),0.6253670975783818
+p,2026Q2,Initial values,-0.514487177995142
+p,2026Q2,Total (smoothed),1.092455873947917
+V,2014Q2,Sanctions,-1.0498856997643193
+V,2014Q3,Sanctions,5.9609364257200905
+V,2014Q4,Sanctions,7.36605214909031
+V,2015Q1,Sanctions,8.806635446954266
+V,2015Q2,Sanctions,9.378830269138119
+V,2015Q3,Sanctions,10.22298758060621
+V,2015Q4,Sanctions,10.647930655190766
+V,2016Q1,Sanctions,10.840783755981004
+V,2016Q2,Sanctions,10.66154695536997
+V,2016Q3,Sanctions,13.203404251861013
+V,2016Q4,Sanctions,14.267827412781543
+V,2017Q1,Sanctions,14.505351475604972
+V,2017Q2,Sanctions,14.644335662043236
+V,2017Q3,Sanctions,14.808924938748666
+V,2017Q4,Sanctions,15.490886205876096
+V,2018Q1,Sanctions,15.818441572623057
+V,2018Q2,Sanctions,15.68745415961067
+V,2018Q3,Sanctions,15.7600600533989
+V,2018Q4,Sanctions,15.567813521380293
+V,2019Q1,Sanctions,16.64186196981971
+V,2019Q2,Sanctions,16.539797633473228
+V,2019Q3,Sanctions,16.324198603820573
+V,2019Q4,Sanctions,16.019336420799384
+V,2020Q1,Sanctions,15.817849310587562
+V,2020Q2,Sanctions,15.431797118574787
+V,2020Q3,Sanctions,15.320913226441041
+V,2020Q4,Sanctions,15.351302633256283
+V,2021Q1,Sanctions,15.278905653096636
+V,2021Q2,Sanctions,15.097237224162216
+V,2021Q3,Sanctions,15.080960739809916
+V,2021Q4,Sanctions,15.192734534893654
+V,2022Q1,Sanctions,26.67885377896699
+V,2022Q2,Sanctions,30.847902951522354
+V,2022Q3,Sanctions,33.6427528608756
+V,2022Q4,Sanctions,36.703081253550614
+V,2023Q1,Sanctions,39.208151259238306
+V,2023Q2,Sanctions,41.24404754741889
+V,2023Q3,Sanctions,42.94531755903478
+V,2023Q4,Sanctions,44.485817672229565
+V,2024Q1,Sanctions,46.10417946230619
+V,2024Q2,Sanctions,47.45928313796596
+V,2024Q3,Sanctions,48.34703145823817
+V,2024Q4,Sanctions,49.4893770158303
+V,2025Q1,Sanctions,50.60793347174805
+V,2025Q2,Sanctions,52.16175097178802
+V,2025Q3,Sanctions,53.20240472362558
+V,2025Q4,Sanctions,54.106916089791966
+V,2026Q1,Sanctions,54.945179212872894
+V,2026Q2,Sanctions,56.08517912513088
+V,2014Q2,"Enforcement, legal, volatility",-5.837641636286263
+V,2014Q3,"Enforcement, legal, volatility",7.167427484450429
+V,2014Q4,"Enforcement, legal, volatility",9.227152461430391
+V,2015Q1,"Enforcement, legal, volatility",-16.425454581959823
+V,2015Q2,"Enforcement, legal, volatility",1.4557562731342146
+V,2015Q3,"Enforcement, legal, volatility",13.698716686818976
+V,2015Q4,"Enforcement, legal, volatility",11.954637944576074
+V,2016Q1,"Enforcement, legal, volatility",12.029865748912345
+V,2016Q2,"Enforcement, legal, volatility",11.107099514011235
+V,2016Q3,"Enforcement, legal, volatility",17.36290204995509
+V,2016Q4,"Enforcement, legal, volatility",15.3512619542416
+V,2017Q1,"Enforcement, legal, volatility",10.568992115052065
+V,2017Q2,"Enforcement, legal, volatility",13.445398908050194
+V,2017Q3,"Enforcement, legal, volatility",19.0669259814804
+V,2017Q4,"Enforcement, legal, volatility",19.511915488138442
+V,2018Q1,"Enforcement, legal, volatility",10.016725403368126
+V,2018Q2,"Enforcement, legal, volatility",11.128484425010015
+V,2018Q3,"Enforcement, legal, volatility",12.038285526605383
+V,2018Q4,"Enforcement, legal, volatility",8.956086120390125
+V,2019Q1,"Enforcement, legal, volatility",5.329904866733388
+V,2019Q2,"Enforcement, legal, volatility",10.161723921017966
+V,2019Q3,"Enforcement, legal, volatility",12.457672195200736
+V,2019Q4,"Enforcement, legal, volatility",8.584966426250487
+V,2020Q1,"Enforcement, legal, volatility",7.647711646118796
+V,2020Q2,"Enforcement, legal, volatility",20.373809638109858
+V,2020Q3,"Enforcement, legal, volatility",21.43416364816201
+V,2020Q4,"Enforcement, legal, volatility",16.177645306440937
+V,2021Q1,"Enforcement, legal, volatility",8.269360605367735
+V,2021Q2,"Enforcement, legal, volatility",7.459899903953627
+V,2021Q3,"Enforcement, legal, volatility",15.453722350974587
+V,2021Q4,"Enforcement, legal, volatility",1.428108075303413
+V,2022Q1,"Enforcement, legal, volatility",9.92319658377563
+V,2022Q2,"Enforcement, legal, volatility",-25.66599906915958
+V,2022Q3,"Enforcement, legal, volatility",28.0994432233572
+V,2022Q4,"Enforcement, legal, volatility",22.51621657327418
+V,2023Q1,"Enforcement, legal, volatility",23.728850459176254
+V,2023Q2,"Enforcement, legal, volatility",24.720233593823718
+V,2023Q3,"Enforcement, legal, volatility",26.4715620823726
+V,2023Q4,"Enforcement, legal, volatility",11.897771475960527
+V,2024Q1,"Enforcement, legal, volatility",6.537329976318441
+V,2024Q2,"Enforcement, legal, volatility",6.136587445292845
+V,2024Q3,"Enforcement, legal, volatility",6.919417840936012
+V,2024Q4,"Enforcement, legal, volatility",8.400571952565889
+V,2025Q1,"Enforcement, legal, volatility",-5.758913914972874
+V,2025Q2,"Enforcement, legal, volatility",0.13251100323486845
+V,2025Q3,"Enforcement, legal, volatility",2.2832608687604443
+V,2025Q4,"Enforcement, legal, volatility",4.35025013528044
+V,2026Q1,"Enforcement, legal, volatility",-8.360428383435414
+V,2026Q2,"Enforcement, legal, volatility",0.3780774335201695
+V,2014Q2,"Capital controls, financial demand",0.38877186261654384
+V,2014Q3,"Capital controls, financial demand",0.34986565187772434
+V,2014Q4,"Capital controls, financial demand",-0.5404883163452721
+V,2015Q1,"Capital controls, financial demand",-0.5444672507314815
+V,2015Q2,"Capital controls, financial demand",0.6108773720212427
+V,2015Q3,"Capital controls, financial demand",0.5203837675806585
+V,2015Q4,"Capital controls, financial demand",0.4697773574974965
+V,2016Q1,"Capital controls, financial demand",-0.05899789815743321
+V,2016Q2,"Capital controls, financial demand",0.7968621844195697
+V,2016Q3,"Capital controls, financial demand",0.4043081035438375
+V,2016Q4,"Capital controls, financial demand",0.6766263344283253
+V,2017Q1,"Capital controls, financial demand",1.2094096429961687
+V,2017Q2,"Capital controls, financial demand",1.1131204524167932
+V,2017Q3,"Capital controls, financial demand",1.0387520480642871
+V,2017Q4,"Capital controls, financial demand",1.9916208709889105
+V,2018Q1,"Capital controls, financial demand",2.237403831435431
+V,2018Q2,"Capital controls, financial demand",2.78626336509794
+V,2018Q3,"Capital controls, financial demand",3.9771323369666423
+V,2018Q4,"Capital controls, financial demand",5.035934836615952
+V,2019Q1,"Capital controls, financial demand",5.996494480910309
+V,2019Q2,"Capital controls, financial demand",7.774414911238977
+V,2019Q3,"Capital controls, financial demand",9.704958298724497
+V,2019Q4,"Capital controls, financial demand",3.052802881002851
+V,2020Q1,"Capital controls, financial demand",37.45281892316603
+V,2020Q2,"Capital controls, financial demand",-1.6031673452624982
+V,2020Q3,"Capital controls, financial demand",13.1024207523525
+V,2020Q4,"Capital controls, financial demand",3.3982620447444796
+V,2021Q1,"Capital controls, financial demand",-23.371992387400017
+V,2021Q2,"Capital controls, financial demand",-2.598720244040591
+V,2021Q3,"Capital controls, financial demand",-7.449603122112938
+V,2021Q4,"Capital controls, financial demand",-6.701660322501076
+V,2022Q1,"Capital controls, financial demand",27.65986348852081
+V,2022Q2,"Capital controls, financial demand",48.688108191020646
+V,2022Q3,"Capital controls, financial demand",49.7113112509672
+V,2022Q4,"Capital controls, financial demand",18.22806912496038
+V,2023Q1,"Capital controls, financial demand",13.547036448148953
+V,2023Q2,"Capital controls, financial demand",22.935064036338606
+V,2023Q3,"Capital controls, financial demand",28.160026279402338
+V,2023Q4,"Capital controls, financial demand",16.864283085257313
+V,2024Q1,"Capital controls, financial demand",-41.44704029252114
+V,2024Q2,"Capital controls, financial demand",-27.54284305864637
+V,2024Q3,"Capital controls, financial demand",-18.78333284457371
+V,2024Q4,"Capital controls, financial demand",-12.95776106303987
+V,2025Q1,"Capital controls, financial demand",-3.7687645166545134
+V,2025Q2,"Capital controls, financial demand",-3.1186652329676656
+V,2025Q3,"Capital controls, financial demand",-3.0910065953250117
+V,2025Q4,"Capital controls, financial demand",1.2849364735108029
+V,2026Q1,"Capital controls, financial demand",-6.033818218637545
+V,2026Q2,"Capital controls, financial demand",-0.7237350208028487
+V,2014Q2,Oil price,-0.17996056160525067
+V,2014Q3,Oil price,-0.40101894003593547
+V,2014Q4,Oil price,0.1425844357776052
+V,2015Q1,Oil price,1.9218237087734316
+V,2015Q2,Oil price,3.558700146002818
+V,2015Q3,Oil price,5.1018584588272535
+V,2015Q4,Oil price,7.095424303041493
+V,2016Q1,Oil price,9.588923597588995
+V,2016Q2,Oil price,11.28275968835822
+V,2016Q3,Oil price,12.065612804855657
+V,2016Q4,Oil price,12.450550898620348
+V,2017Q1,Oil price,12.376451608440098
+V,2017Q2,Oil price,12.329226289828815
+V,2017Q3,Oil price,12.326617299567374
+V,2017Q4,Oil price,11.787145278504708
+V,2018Q1,Oil price,10.718870582847703
+V,2018Q2,Oil price,9.284442509911926
+V,2018Q3,Oil price,7.738904544033875
+V,2018Q4,Oil price,6.626858654819774
+V,2019Q1,Oil price,6.018543528049182
+V,2019Q2,Oil price,5.372681901959902
+V,2019Q3,Oil price,4.868890593534492
+V,2019Q4,Oil price,4.541773143668591
+V,2020Q1,Oil price,4.735434296337626
+V,2020Q2,Oil price,6.401732711123749
+V,2020Q3,Oil price,7.886446797959746
+V,2020Q4,Oil price,8.449581972766962
+V,2021Q1,Oil price,7.978349690991254
+V,2021Q2,Oil price,6.621396020496748
+V,2021Q3,Oil price,5.065212074540372
+V,2021Q4,Oil price,3.3967487662421325
+V,2022Q1,Oil price,1.2540985089361905
+V,2022Q2,Oil price,-1.3665530871499754
+V,2022Q3,Oil price,-3.536247247756377
+V,2022Q4,Oil price,-4.901767989943894
+V,2023Q1,Oil price,-5.745383936080869
+V,2023Q2,Oil price,-6.265917746322981
+V,2023Q3,Oil price,-6.976853217939404
+V,2023Q4,Oil price,-7.783867165920396
+V,2024Q1,Oil price,-8.463616813519792
+V,2024Q2,Oil price,-9.224226752773955
+V,2024Q3,Oil price,-9.847577448456509
+V,2024Q4,Oil price,-10.154689193480294
+V,2025Q1,Oil price,-10.421850977078888
+V,2025Q2,Oil price,-10.458586251424967
+V,2025Q3,Oil price,-10.39931396120322
+V,2025Q4,Oil price,-10.256729189623897
+V,2026Q1,Oil price,-10.643088557024148
+V,2026Q2,Oil price,-12.080799146665937
+V,2014Q2,"Foreign demand, risk premium",14.82553358733676
+V,2014Q3,"Foreign demand, risk premium",26.39177965775253
+V,2014Q4,"Foreign demand, risk premium",18.092310113525187
+V,2015Q1,"Foreign demand, risk premium",6.567179055597364
+V,2015Q2,"Foreign demand, risk premium",11.830825421302185
+V,2015Q3,"Foreign demand, risk premium",3.4695111697596195
+V,2015Q4,"Foreign demand, risk premium",-3.227310010494477
+V,2016Q1,"Foreign demand, risk premium",-14.398674224637102
+V,2016Q2,"Foreign demand, risk premium",-14.030930297663193
+V,2016Q3,"Foreign demand, risk premium",-11.420236154372397
+V,2016Q4,"Foreign demand, risk premium",-7.503928531062652
+V,2017Q1,"Foreign demand, risk premium",1.9159900506882428
+V,2017Q2,"Foreign demand, risk premium",11.484514828702839
+V,2017Q3,"Foreign demand, risk premium",14.316284265974577
+V,2017Q4,"Foreign demand, risk premium",16.33351003042184
+V,2018Q1,"Foreign demand, risk premium",21.490583805009283
+V,2018Q2,"Foreign demand, risk premium",17.817599650241732
+V,2018Q3,"Foreign demand, risk premium",11.661043494515779
+V,2018Q4,"Foreign demand, risk premium",8.202570527125747
+V,2019Q1,"Foreign demand, risk premium",9.515950768977799
+V,2019Q2,"Foreign demand, risk premium",10.517412041280055
+V,2019Q3,"Foreign demand, risk premium",11.032605914578342
+V,2019Q4,"Foreign demand, risk premium",12.137595095616392
+V,2020Q1,"Foreign demand, risk premium",12.588882226659388
+V,2020Q2,"Foreign demand, risk premium",14.569173114074617
+V,2020Q3,"Foreign demand, risk premium",12.272945746010658
+V,2020Q4,"Foreign demand, risk premium",7.004525784552528
+V,2021Q1,"Foreign demand, risk premium",3.7227864992417636
+V,2021Q2,"Foreign demand, risk premium",-1.2900193627447685
+V,2021Q3,"Foreign demand, risk premium",-6.199657475519572
+V,2021Q4,"Foreign demand, risk premium",-7.559649514300897
+V,2022Q1,"Foreign demand, risk premium",-22.84196001694203
+V,2022Q2,"Foreign demand, risk premium",3.4176200552071725
+V,2022Q3,"Foreign demand, risk premium",26.868452543100965
+V,2022Q4,"Foreign demand, risk premium",41.441707533378434
+V,2023Q1,"Foreign demand, risk premium",40.21225537274641
+V,2023Q2,"Foreign demand, risk premium",29.230091885767933
+V,2023Q3,"Foreign demand, risk premium",7.385747112884728
+V,2023Q4,"Foreign demand, risk premium",-4.362340314485344
+V,2024Q1,"Foreign demand, risk premium",-11.738940962726597
+V,2024Q2,"Foreign demand, risk premium",-18.28003972177605
+V,2024Q3,"Foreign demand, risk premium",-21.555565816837177
+V,2024Q4,"Foreign demand, risk premium",-33.92445132160277
+V,2025Q1,"Foreign demand, risk premium",-33.698069120180875
+V,2025Q2,"Foreign demand, risk premium",-21.41001193803101
+V,2025Q3,"Foreign demand, risk premium",-12.091599352413613
+V,2025Q4,"Foreign demand, risk premium",-3.735289874381451
+V,2026Q1,"Foreign demand, risk premium",6.4798357972619565
+V,2026Q2,"Foreign demand, risk premium",15.442258440857797
+V,2014Q2,"Domestic (TFP, monetary)",-0.5387087970913769
+V,2014Q3,"Domestic (TFP, monetary)",-0.582543586260282
+V,2014Q4,"Domestic (TFP, monetary)",-1.4951478474362878
+V,2015Q1,"Domestic (TFP, monetary)",-8.24491080253287
+V,2015Q2,"Domestic (TFP, monetary)",-9.733927571223031
+V,2015Q3,"Domestic (TFP, monetary)",-10.808370420094372
+V,2015Q4,"Domestic (TFP, monetary)",-12.509689088788258
+V,2016Q1,"Domestic (TFP, monetary)",-15.401307979954458
+V,2016Q2,"Domestic (TFP, monetary)",-15.238832844974459
+V,2016Q3,"Domestic (TFP, monetary)",-14.61754347724058
+V,2016Q4,"Domestic (TFP, monetary)",-13.953953710010518
+V,2017Q1,"Domestic (TFP, monetary)",-13.355843422214775
+V,2017Q2,"Domestic (TFP, monetary)",-12.639653448174606
+V,2017Q3,"Domestic (TFP, monetary)",-11.04329201877545
+V,2017Q4,"Domestic (TFP, monetary)",-8.60268055777122
+V,2018Q1,"Domestic (TFP, monetary)",-7.851685965188702
+V,2018Q2,"Domestic (TFP, monetary)",-6.610752969607648
+V,2018Q3,"Domestic (TFP, monetary)",-5.5476117427621325
+V,2018Q4,"Domestic (TFP, monetary)",-5.634646295124568
+V,2019Q1,"Domestic (TFP, monetary)",-6.513521913129177
+V,2019Q2,"Domestic (TFP, monetary)",-5.9737074779718755
+V,2019Q3,"Domestic (TFP, monetary)",-5.681281296271477
+V,2019Q4,"Domestic (TFP, monetary)",-5.880627429845756
+V,2020Q1,"Domestic (TFP, monetary)",-7.200676901119734
+V,2020Q2,"Domestic (TFP, monetary)",-7.794696348778102
+V,2020Q3,"Domestic (TFP, monetary)",-7.174423659772217
+V,2020Q4,"Domestic (TFP, monetary)",-7.534014601821537
+V,2021Q1,"Domestic (TFP, monetary)",-7.042507173795487
+V,2021Q2,"Domestic (TFP, monetary)",-6.396298710707541
+V,2021Q3,"Domestic (TFP, monetary)",-3.408640152710554
+V,2021Q4,"Domestic (TFP, monetary)",-2.996312447196095
+V,2022Q1,"Domestic (TFP, monetary)",-1.3681931932553815
+V,2022Q2,"Domestic (TFP, monetary)",-5.653273803356622
+V,2022Q3,"Domestic (TFP, monetary)",-1.2325763024224623
+V,2022Q4,"Domestic (TFP, monetary)",0.47754505633443406
+V,2023Q1,"Domestic (TFP, monetary)",1.3623938938113924
+V,2023Q2,"Domestic (TFP, monetary)",1.3177101605767723
+V,2023Q3,"Domestic (TFP, monetary)",3.132866885705689
+V,2023Q4,"Domestic (TFP, monetary)",2.9480916124930645
+V,2024Q1,"Domestic (TFP, monetary)",2.1070804464988675
+V,2024Q2,"Domestic (TFP, monetary)",1.6623374930937966
+V,2024Q3,"Domestic (TFP, monetary)",2.101926133629552
+V,2024Q4,"Domestic (TFP, monetary)",2.4325827274094642
+V,2025Q1,"Domestic (TFP, monetary)",0.7651862144502184
+V,2025Q2,"Domestic (TFP, monetary)",0.20028738509159533
+V,2025Q3,"Domestic (TFP, monetary)",-0.19640810877960904
+V,2025Q4,"Domestic (TFP, monetary)",-0.5632401428118732
+V,2026Q1,"Domestic (TFP, monetary)",-1.7651313715762686
+V,2026Q2,"Domestic (TFP, monetary)",-0.3911772784236267
+V,2014Q2,Initial values,-92.03185574859704
+V,2014Q2,Total (smoothed),-84.42374699339095
+V,2014Q3,Initial values,-93.14801061300223
+V,2014Q3,Total (smoothed),-54.26156391949769
+V,2014Q4,Initial values,-93.94084893509587
+V,2014Q4,Total (smoothed),-61.14838593905394
+V,2015Q1,Initial values,-94.40022987285813
+V,2015Q1,Total (smoothed),-102.31942429675725
+V,2015Q2,Initial values,-94.546685383963
+V,2015Q2,Total (smoothed),-77.44562347358745
+V,2015Q3,Initial values,-94.41488204985173
+V,2015Q3,Total (smoothed),-72.20979480635337
+V,2015Q4,Initial values,-94.0441745503531
+V,2015Q4,Total (smoothed),-79.61340338933002
+V,2016Q1,Initial values,-93.47345446440382
+V,2016Q1,Total (smoothed),-90.87286146467046
+V,2016Q2,Initial values,-92.73855929253112
+V,2016Q2,Total (smoothed),-88.16005409300976
+V,2016Q3,Initial values,-91.87117273539384
+V,2016Q3,Total (smoothed),-74.87272515679122
+V,2016Q4,Initial values,-90.8985639269438
+V,2016Q4,Total (smoothed),-69.61017956794515
+V,2017Q1,Initial values,-89.8437727462309
+V,2017Q1,Total (smoothed),-62.62342127566412
+V,2017Q2,Initial values,-88.72600888713315
+V,2017Q2,Total (smoothed),-48.349066194265866
+V,2017Q3,Initial values,-87.56113094050166
+V,2017Q3,Total (smoothed),-37.046918425441795
+V,2017Q4,Initial values,-86.36213161623849
+V,2017Q4,Total (smoothed),-29.849734300079703
+V,2018Q1,Initial values,-85.1395910621845
+V,2018Q1,Total (smoothed),-32.70925183208959
+V,2018Q2,Initial values,-83.90208122893814
+V,2018Q2,Total (smoothed),-33.808590088673505
+V,2018Q3,Initial values,-82.6565161478969
+V,2018Q3,Total (smoothed),-37.02870193513844
+V,2018Q4,Initial values,-81.40844942564307
+V,2018Q4,Total (smoothed),-42.65383206043575
+V,2019Q1,Initial values,-80.16232343718495
+V,2019Q1,Total (smoothed),-43.17308973582372
+V,2019Q2,Initial values,-78.92167599255902
+V,2019Q2,Total (smoothed),-34.52935306156075
+V,2019Q3,Initial values,-77.68931048951947
+V,2019Q3,Total (smoothed),-28.982266179932317
+V,2019Q4,Initial values,-76.46743525008559
+V,2019Q4,Total (smoothed),-38.011588712593635
+V,2020Q1,Initial values,-75.25777716539142
+V,2020Q1,Total (smoothed),-4.215757663641744
+V,2020Q2,Initial values,-74.06167411025972
+V,2020Q2,Total (smoothed),-26.683025222417292
+V,2020Q3,Initial values,-72.88014992849347
+V,2020Q3,Total (smoothed),-10.037683417339712
+V,2020Q4,Initial values,-71.71397517875971
+V,2020Q4,Total (smoothed),-28.866672038820067
+V,2021Q1,Initial values,-70.56371628927234
+V,2021Q1,Total (smoothed),-65.72881340177044
+V,2021Q2,Initial values,-69.42977530245938
+V,2021Q2,Total (smoothed),-50.53628047133968
+V,2021Q3,Initial values,-68.31242199562767
+V,2021Q3,Total (smoothed),-49.77042758064585
+V,2021Q4,Initial values,-67.21181983364535
+V,2021Q4,Total (smoothed),-64.45185074120423
+V,2022Q1,Initial values,-66.12804693674937
+V,2022Q1,Total (smoothed),-24.82218778674715
+V,2022Q2,Initial values,-65.06111302245269
+V,2022Q2,Total (smoothed),-14.793307784368695
+V,2022Q3,Initial values,-64.01097309743511
+V,2022Q3,Total (smoothed),69.54216323068702
+V,2022Q4,Initial values,-62.97753852632109
+V,2022Q4,Total (smoothed),51.48731302523306
+V,2023Q1,Initial values,-61.960685983378546
+V,2023Q1,Total (smoothed),50.35261751366192
+V,2023Q2,Initial values,-60.960264695355555
+V,2023Q2,Total (smoothed),52.22096478224737
+V,2023Q3,Initial values,-59.97610230459428
+V,2023Q3,Total (smoothed),41.14256439686644
+V,2023Q4,Initial values,-59.008009617769396
+V,2023Q4,Total (smoothed),5.04174674776532
+V,2024Q1,Initial values,-58.05578445413499
+V,2024Q1,Total (smoothed),-64.956792637779
+V,2024Q2,Initial values,-57.119214765701614
+V,2024Q2,Total (smoothed),-56.90811622254538
+V,2024Q3,Initial values,-56.19808116836209
+V,2024Q3,Total (smoothed),-49.016181845425756
+V,2024Q4,Initial values,-55.29215899607996
+V,2024Q4,Total (smoothed),-52.006528878397226
+V,2025Q1,Initial values,-54.40121996859519
+V,2025Q1,Total (smoothed),-56.67569881128408
+V,2025Q2,Initial values,-53.52503354565269
+V,2025Q2,Total (smoothed),-36.01774760796185
+V,2025Q3,Initial values,-52.66336802671006
+V,2025Q3,Total (smoothed),-22.956030452045503
+V,2025Q4,Initial values,-51.815991443762385
+V,2025Q4,Total (smoothed),-6.629147951996389
+V,2026Q1,Initial values,-50.982672285802416
+V,2026Q1,Total (smoothed),-16.360123806340955
+V,2026Q2,Initial values,-50.16318008608449
+V,2026Q2,Total (smoothed),8.546623467531939
