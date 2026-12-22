@@ -1,0 +1,342 @@
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+warning: function /usr/lib/dynare/matlab/dynare.m shadows a core library function
+warning: function /usr/lib/dynare/matlab/+identification/display.m shadows a built-in function
+warning: function /usr/lib/dynare/matlab/+identification/display.m shadows a built-in function
+warning: X13 binary is not available.
+If you are under Debian or Ubuntu, you can install it through your package manager, with 'apt install x13as'.
+If you are under Windows or macOS, this probably means that you did not install the dseries toolbox through an official package.
+Starting Dynare (version 6.0).
+Calling Dynare with arguments: noclearall nograph
+Starting preprocessing of the model file ...
+Found 51 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+15 block(s) found:
+  14 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 22 equation(s)
+                                 and 22 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+3 block(s) found:
+  2 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 26 equation(s)
+                                 and 20 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+STEADY-STATE RESULTS:
+
+C           		 0.170434
+N           		 0.333333
+w           		 0.360634
+Y           		 0.192338
+M           		 0.036951
+mc          		 0.833333
+Pi          		 1
+R           		 1.0101
+q           		 1
+X           		 0.0219038
+b           		 0
+Psi         		 1
+taub        		 0.09
+tauc        		 0.124657
+om          		 0.2
+taubar      		 0.0844214
+taubx       		 0.09
+taucx       		 0.144657
+omx         		 0.100988
+taubarx     		 0.0873385
+p           		 0.03
+Qc          		 0.0073902
+Qx          		 0.00442404
+EXR         		 0.0438076
+gdp         		 0.170434
+s           		 0.8
+enf         		 0.05
+leg         		 0
+vol         		 1
+ze          		 -2.94444
+a           		 0
+ystar       		 0
+po          		 0
+dep         		 1
+cc          		 0
+xh          		 0
+hc          		 0.00923775
+H           		 0
+V           		 0.0236285
+dgdp_obs    		 0
+dM_obs      		 0
+dq_obs      		 0
+infl_obs    		 0
+rate_obs    		 1.0101
+prem_obs    		 3
+share_obs   		 20
+s_obs       		 0.8
+dpo_obs     		 0
+dlshare_obs 		 0
+dlvol_obs   		 0
+cc_obs      		 0
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+               0                0                0
+       6.489e-18        6.489e-18                0
+       2.948e-17       -2.948e-17                0
+       8.583e-16        8.583e-16                0
+        1.14e-14        -1.14e-14                0
+       2.546e-09       -2.546e-09                0
+       2.546e-09        2.546e-09                0
+          0.7999           0.7999                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+             0.9              0.9                0
+          0.9865           0.9865                0
+           1.024            1.024                0
+           1.136            1.111           0.2377
+           1.136            1.111          -0.2377
+        3.69e+19         3.69e+19                0
+             Inf             -Inf                0
+
+There are 5 eigenvalue(s) larger than 1 in modulus for 5 forward-looking variable(s)
+The rank condition is verified.
+
+
+
+You did not declare endogenous variables after the estimation/calib_smoother command.
+warning: gaminv: calculation failed to converge for some values.
+warning: called from
+    gaminv at line 101 column 7
+    prior_bounds at line 57 column 26
+    dynare_estimation_init at line 193 column 16
+    dynare_estimation_1 at line 119 column 93
+    dynare_estimation at line 105 column 5
+    driver at line 1934 column 14
+    dynare at line 318 column 5
+
+Initial value of the log posterior (or likelihood): -1007.3744
+warning: gaminv: calculation failed to converge for some values.
+warning: called from
+    gaminv at line 101 column 7
+    prior_bounds at line 57 column 26
+    dprior at line 74 column 20
+    hssmc at line 43 column 11
+    dynare_estimation_1 at line 398 column 31
+    dynare_estimation at line 105 column 5
+    driver at line 1934 column 14
+    dynare at line 318 column 5
+
+Estimation:hssmc: Initialization...
+Estimation:hssmc: Searching for initial values...
+Estimation:hssmc: Initial values found (22.32s)
+
+#Iter.       lambda        ESS          Acceptance rate   scale   resample   seconds
+  1          0.0000     0.00000E+00         0.0000        0.000      no       22.32
+  2          0.0000     1.49955E+03         0.0073        0.525      no       56.12
+  3          0.0000     1.48529E+03         0.0113        0.500      no       49.28
+  4          0.0000     1.42338E+03         0.0093        0.476      no       45.95
+  5          0.0000     1.28247E+03         0.0187        0.453      no       44.59
+  6          0.0000     1.06294E+03         0.0187        0.432      no       42.71
+  7          0.0000     8.05545E+02         0.0347        0.411      no       39.69
+  8          0.0000     5.61626E+02         0.0120        0.392     yes       35.77
+  9          0.0000     1.29898E+03         0.0220        0.373      no       40.81
+ 10          0.0000     9.31263E+02         0.0293        0.355      no       36.08
+ 11          0.0000     5.88706E+02         0.0500        0.339     yes       26.30
+ 12          0.0000     1.27314E+03         0.0727        0.323      no       23.99
+ 13          0.0000     8.92958E+02         0.1120        0.309      no       23.00
+ 14          0.0001     5.84445E+02         0.1560        0.296     yes       22.00
+ 15          0.0001     1.30606E+03         0.1727        0.287      no       22.80
+ 16          0.0001     9.37677E+02         0.2047        0.279      no       23.32
+ 17          0.0001     5.60833E+02         0.2507        0.274     yes       22.61
+ 18          0.0002     1.26631E+03         0.2287        0.274      no       21.45
+ 19          0.0002     8.51226E+02         0.2413        0.272      no       21.64
+ 20          0.0003     5.37477E+02         0.2600        0.271     yes       21.92
+ 21          0.0003     1.30619E+03         0.2727        0.272      no       21.86
+ 22          0.0004     8.83281E+02         0.3113        0.274      no       22.28
+ 23          0.0005     3.67780E+02         0.2620        0.281     yes       22.44
+ 24          0.0006     1.08782E+03         0.3100        0.282      no       22.51
+ 25          0.0007     4.06963E+02         0.2813        0.288     yes       22.89
+ 26          0.0008     1.08262E+03         0.3647        0.292      no       23.32
+ 27          0.0009     7.05770E+02         0.3813        0.302     yes       23.72
+ 28          0.0011     1.33917E+03         0.4820        0.314      no       23.56
+ 29          0.0012     1.10246E+03         0.5407        0.329      no       23.02
+ 30          0.0014     8.43879E+02         0.5767        0.345      no       23.19
+ 31          0.0016     5.62388E+02         0.5587        0.362     yes       22.02
+ 32          0.0019     1.36120E+03         0.5733        0.380      no       25.21
+ 33          0.0021     9.96414E+02         0.5640        0.399      no       22.99
+ 34          0.0024     5.91952E+02         0.5353        0.419     yes       22.04
+ 35          0.0027     1.31348E+03         0.5267        0.439      no       23.90
+ 36          0.0030     9.43450E+02         0.5060        0.461      no       28.45
+ 37          0.0034     6.07527E+02         0.5093        0.483     yes       36.56
+ 38          0.0038     1.34469E+03         0.5087        0.506      no       34.72
+ 39          0.0042     1.02234E+03         0.4820        0.531      no       35.54
+ 40          0.0047     6.94763E+02         0.4893        0.556     yes       35.93
+ 41          0.0052     1.35144E+03         0.4680        0.583      no       36.31
+ 42          0.0057     1.02311E+03         0.4253        0.610      no       36.28
+ 43          0.0063     6.61995E+02         0.4227        0.637     yes       35.87
+ 44          0.0069     1.32488E+03         0.4180        0.665      no       36.97
+ 45          0.0076     9.38802E+02         0.3953        0.694      no       37.70
+ 46          0.0083     5.49623E+02         0.3360        0.723     yes       37.28
+ 47          0.0091     1.27758E+03         0.3407        0.744      no       38.32
+ 48          0.0099     8.39014E+02         0.3260        0.767      no       37.76
+ 49          0.0108     4.81900E+02         0.2800        0.788     yes       37.94
+ 50          0.0117     1.27709E+03         0.2627        0.798      no       38.25
+ 51          0.0127     8.28216E+02         0.2813        0.802      no       38.36
+ 52          0.0137     4.04672E+02         0.2847        0.811     yes       38.56
+ 53          0.0148     1.17788E+03         0.2960        0.822      no       38.94
+ 54          0.0160     5.51043E+02         0.3153        0.837     yes       38.26
+ 55          0.0173     1.07871E+03         0.2967        0.857      no       37.75
+ 56          0.0186     4.55970E+02         0.2947        0.872     yes       36.27
+ 57          0.0200     1.03320E+03         0.2687        0.887      no       37.27
+ 58          0.0214     4.07839E+02         0.2427        0.894     yes       35.99
+ 59          0.0230     1.05720E+03         0.2327        0.891      no       36.93
+ 60          0.0246     4.68454E+02         0.1893        0.885     yes       38.95
+ 61          0.0263     1.12236E+03         0.1960        0.865      no       37.03
+ 62          0.0281     5.66721E+02         0.1833        0.847     yes       37.01
+ 63          0.0300     1.20539E+03         0.2040        0.827      no       38.26
+ 64          0.0320     7.50164E+02         0.2173        0.812      no       36.75
+ 65          0.0340     3.71250E+02         0.1727        0.802     yes       37.22
+ 66          0.0362     1.19650E+03         0.1627        0.780      no       36.55
+ 67          0.0385     4.82044E+02         0.1453        0.756     yes       36.11
+ 68          0.0409     1.01734E+03         0.1807        0.730      no       37.25
+ 69          0.0434     3.27175E+02         0.1393        0.712     yes       33.65
+ 70          0.0460     1.08324E+03         0.2100        0.687      no       34.28
+ 71          0.0487     6.97758E+02         0.2260        0.676     yes       35.68
+ 72          0.0516     1.36491E+03         0.3027        0.670      no       33.72
+ 73          0.0545     1.17225E+03         0.3853        0.683      no       35.96
+ 74          0.0576     9.32084E+02         0.4120        0.710      no       33.98
+ 75          0.0608     6.45617E+02         0.4027        0.741     yes       35.43
+ 76          0.0642     1.39542E+03         0.3687        0.772      no       34.60
+ 77          0.0677     1.13100E+03         0.3433        0.800      no       37.07
+ 78          0.0713     8.07382E+02         0.3373        0.826      no       36.22
+ 79          0.0751     5.17743E+02         0.3207        0.851     yes       35.05
+ 80          0.0790     1.36247E+03         0.3147        0.872      no       34.34
+ 81          0.0831     1.05195E+03         0.3020        0.893      no       37.11
+ 82          0.0873     7.23086E+02         0.2593        0.911     yes       36.00
+ 83          0.0917     1.36468E+03         0.2573        0.914      no       36.79
+ 84          0.0963     1.08001E+03         0.2307        0.917      no       39.52
+ 85          0.1010     7.85532E+02         0.2547        0.910      no       35.21
+ 86          0.1059     5.51757E+02         0.2133        0.911     yes       36.18
+ 87          0.1110     1.39705E+03         0.2127        0.898      no       37.10
+ 88          0.1162     1.16204E+03         0.2340        0.885      no       37.32
+ 89          0.1217     8.92993E+02         0.2333        0.880      no       37.15
+ 90          0.1273     6.49122E+02         0.2020        0.874     yes       35.87
+ 91          0.1331     1.39265E+03         0.2087        0.858      no       38.75
+ 92          0.1391     1.10889E+03         0.2100        0.844      no       37.34
+ 93          0.1453     7.37371E+02         0.1993        0.831     yes       36.71
+ 94          0.1518     1.34855E+03         0.2000        0.815      no       37.65
+ 95          0.1584     9.69672E+02         0.2007        0.800      no       34.86
+ 96          0.1653     5.92758E+02         0.2000        0.785     yes       37.78
+ 97          0.1723     1.34952E+03         0.1907        0.770      no       38.01
+ 98          0.1796     1.04498E+03         0.2353        0.753      no       36.81
+ 99          0.1871     7.60772E+02         0.2160        0.748      no       38.78
+100          0.1949     5.47328E+02         0.2160        0.738     yes       37.98
+101          0.2029     1.41001E+03         0.2093        0.729      no       36.74
+102          0.2111     1.21802E+03         0.2447        0.717      no       34.17
+103          0.2196     9.82409E+02         0.2193        0.716      no       35.44
+104          0.2284     7.31660E+02         0.2300        0.707     yes       37.76
+105          0.2373     1.42054E+03         0.2193        0.701      no       36.91
+106          0.2466     1.20834E+03         0.2433        0.693      no       36.50
+107          0.2561     9.13823E+02         0.2440        0.691      no       23.45
+108          0.2659     6.18181E+02         0.2487        0.690     yes       23.77
+109          0.2760     1.39411E+03         0.2633        0.689      no       22.84
+110          0.2864     1.11735E+03         0.2747        0.693      no       24.36
+111          0.2970     7.75994E+02         0.2613        0.700      no       24.08
+112          0.3080     4.82235E+02         0.2340        0.703     yes       23.30
+113          0.3192     1.35593E+03         0.2427        0.698      no       22.98
+114          0.3308     1.03450E+03         0.2227        0.696      no       23.88
+115          0.3427     6.88969E+02         0.1987        0.689     yes       23.90
+116          0.3549     1.34658E+03         0.2180        0.675      no       22.68
+117          0.3674     9.86106E+02         0.2180        0.667      no       22.25
+118          0.3802     6.05377E+02         0.2033        0.659     yes       22.02
+119          0.3934     1.34249E+03         0.2013        0.647      no       22.01
+120          0.4069     1.00592E+03         0.2007        0.635      no       21.92
+121          0.4207     6.83225E+02         0.2027        0.623     yes       22.47
+122          0.4349     1.37504E+03         0.2207        0.612      no       22.81
+123          0.4495     1.10804E+03         0.1887        0.605      no       21.86
+124          0.4644     8.17908E+02         0.2487        0.591      no       22.38
+125          0.4797     5.74111E+02         0.2220        0.590     yes       22.31
+126          0.4953     1.41122E+03         0.2300        0.584      no       22.97
+127          0.5114     1.20095E+03         0.2260        0.579      no       22.51
+128          0.5278     9.35555E+02         0.2360        0.574      no       21.34
+129          0.5446     6.71576E+02         0.2340        0.571     yes       23.08
+130          0.5618     1.40722E+03         0.2200        0.567      no       22.64
+131          0.5795     1.16321E+03         0.2460        0.560      no       22.83
+132          0.5975     8.57065E+02         0.2527        0.559      no       21.74
+133          0.6160     5.87419E+02         0.2227        0.560     yes       22.24
+134          0.6348     1.40670E+03         0.2340        0.554      no       22.21
+135          0.6541     1.18806E+03         0.2433        0.551      no       22.60
+136          0.6739     9.24433E+02         0.2367        0.549      no       21.52
+137          0.6941     6.28613E+02         0.2013        0.546     yes       22.67
+138          0.7147     1.37160E+03         0.2073        0.536      no       21.54
+139          0.7358     9.32381E+02         0.2213        0.527      no       21.76
+140          0.7574     4.03576E+02         0.1707        0.521     yes       21.72
+141          0.7794     1.22811E+03         0.2060        0.507      no       22.42
+142          0.8019     7.26505E+02         0.1447        0.498     yes       22.96
+143          0.8249     1.28552E+03         0.1753        0.481      no       21.18
+144          0.8484     9.52278E+02         0.2253        0.468      no       21.58
+145          0.8724     6.90620E+02         0.1967        0.464     yes       21.48
+146          0.8969     1.39312E+03         0.2920        0.454      no       21.83
+147          0.9219     1.16000E+03         0.3507        0.462      no       20.99
+148          0.9474     8.87417E+02         0.3813        0.477      no       20.81
+149          0.9734     6.35961E+02         0.3607        0.496     yes       21.91
+150          1.0000     1.41654E+03         0.3747        0.513      no       20.75
+
+
+ESTIMATION RESULTS
+
+Log data density is -1471.974245.
+
+parameters
+         prior mean   post. mean        90% HPD interval    prior       pstdev
+
+lam          30.000       1.4396      1.1093      1.7208     gamm      10.0000
+psi1          0.030       0.0058      0.0023      0.0111     gamm       0.0150
+psi2          0.500       0.4967      0.3545      0.6502     gamm       0.2000
+phis          0.080       0.3558      0.3232      0.3849     gamm       0.0300
+omt           0.500       0.6707      0.5833      0.7496     beta       0.2500
+ds            0.150       0.0707      0.0408      0.1057     beta       0.0800
+phipi         1.700       0.9987      0.9976      0.9999     norm       0.2000
+phiy          0.150       0.0727      0.0443      0.1032     gamm       0.0500
+rhos          0.800       0.9746      0.9626      0.9864     beta       0.1000
+rhoe          0.800       0.9995      0.9991      0.9998     beta       0.1000
+rhol          0.800       0.2586      0.2052      0.3249     beta       0.1000
+rhov          0.800       0.9362      0.9150      0.9571     beta       0.1000
+rhoa          0.800       0.7985      0.7389      0.8546     beta       0.1000
+rhoy          0.800       0.9821      0.9695      0.9927     beta       0.1000
+rhop          0.800       0.9603      0.9462      0.9717     beta       0.1000
+gam1          5.000       0.8429      0.4228      1.3008     gamm       2.5000
+gam2          0.500       3.1805      2.9633      3.3761     gamm       0.2500
+rhoh          0.800       0.1535      0.1127      0.2058     beta       0.1000
+rhoc          0.800       0.5430      0.4662      0.6138     beta       0.1000
+hsh           0.250       0.8087      0.6277      0.9672     gamm       0.1500
+vsh           0.500       0.7544      0.6469      0.8660     beta       0.2000
+
+standard deviation of shocks
+         prior mean   post. mean        90% HPD interval    prior       pstdev
+
+es            0.050       0.0658      0.0571      0.0723     invg          Inf
+ee            0.200       0.1414      0.0974      0.1830     invg          Inf
+el            0.100       0.2381      0.1766      0.3018     invg          Inf
+ev            0.100       1.7941      1.6042      1.9721     invg          Inf
+ea            0.010       0.0383      0.0314      0.0464     invg          Inf
+ey            0.020       0.0822      0.0674      0.0975     invg          Inf
+ep            0.100       0.1524      0.1281      0.1783     invg          Inf
+em            0.005       0.0142      0.0131      0.0154     invg          Inf
+erp           0.005       0.0412      0.0401      0.0425     invg          Inf
+me_s          0.020       0.0262      0.0167      0.0349     invg          Inf
+me_dls       50.000     120.4798     85.3881    152.6092     invg          Inf
+eh            0.100       0.5783      0.5032      0.6705     invg          Inf
+ecc           0.100       0.2422      0.2040      0.2786     invg          Inf
+me_v         30.000      44.9028     39.9019     49.0169     invg          Inf
+Total computing time : 1h16m13s
+Note: warning(s) encountered in MATLAB/Octave code

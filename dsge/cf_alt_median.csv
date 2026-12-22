@@ -1,0 +1,2 @@
+draw,gdp_base,gdp_nocomm,gdp_nocrypto,leak_comm,leak_all,gap_comm_pp,imp_base,imp_nocomm,om_base,oma_base,oma_nocomm,gdp_imponly,leak_imponly
+1,-2.636656,-2.590155,-2.594939,-1.795318,-1.607641,-0.046502,-10.818056,-10.562047,0.140000,0.310816,0.353901,-2.636975,-1.807604
